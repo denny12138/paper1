@@ -1,0 +1,47 @@
+[
+  {
+    "file_name": "qwen_baseline_eval200.jsonl",
+    "prompt_mode": "baseline",
+    "total": 200,
+    "tp": 16,
+    "fp": 8,
+    "tn": 92,
+    "fn": 84,
+    "accuracy": 0.54,
+    "precision_yes": 0.6667,
+    "recall_yes": 0.16,
+    "f1_yes": 0.2581,
+    "yes_ratio": 0.12,
+    "avg_latency_sec": 0.6769
+  },
+  {
+    "file_name": "qwen_evidence_eval200.jsonl",
+    "prompt_mode": "evidence",
+    "total": 200,
+    "tp": 17,
+    "fp": 8,
+    "tn": 92,
+    "fn": 83,
+    "accuracy": 0.545,
+    "precision_yes": 0.68,
+    "recall_yes": 0.17,
+    "f1_yes": 0.272,
+    "yes_ratio": 0.125,
+    "avg_latency_sec": 0.578
+  },
+  {
+    "file_name": "qwen_permissive_eval200.jsonl",
+    "prompt_mode": "permissive",
+    "total": 200,
+    "tp": 15,
+    "fp": 8,
+    "tn": 92,
+    "fn": 85,
+    "accuracy": 0.535,
+    "precision_yes": 0.6522,
+    "recall_yes": 0.15,
+    "f1_yes": 0.2439,
+    "yes_ratio": 0.115,
+    "avg_latency_sec": 0.6018
+  }
+]

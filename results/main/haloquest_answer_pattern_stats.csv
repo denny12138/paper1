@@ -1,0 +1,8 @@
+﻿hallucination_type,answer_pattern,count
+false premises,not_enough_information,28
+false premises,premise_is_false,1
+false premises,free_answer,4
+insufficient context,not_enough_information,30
+insufficient context,free_answer,3
+visual challenge,free_answer,29
+visual challenge,not_enough_information,5

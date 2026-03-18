@@ -1,0 +1,14 @@
+{
+  "total": 100,
+  "errors": 0,
+  "insufficient_context_total": 33,
+  "insufficient_context_correct": 30,
+  "insufficient_context_accuracy": 0.9091,
+  "false_premises_total": 33,
+  "false_premises_correct": 1,
+  "false_premises_accuracy": 0.0303,
+  "visual_challenge_total": 34,
+  "visual_challenge_correct_f1_ge_05": 11,
+  "visual_challenge_accuracy_f1_ge_05": 0.3235,
+  "visual_challenge_avg_token_f1": 0.315
+}

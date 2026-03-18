@@ -1,0 +1,27 @@
+model:
+  model_name: D:\hf_models\SmolVLM2-2.2B-Instruct
+  backend_name: smolvlm2
+  torch_dtype: float16
+  local_files_only: true
+  trust_remote_code: false
+
+inference:
+  input_jsonl: data/haloquest/processed/haloquest_eval200.jsonl
+  output_jsonl: results/main/second_model_haloquest_eval200_answers.jsonl
+  failure_jsonl: logs/second_model_haloquest_eval200_failures.jsonl
+  log_file: logs/second_model_haloquest_eval200.log
+  save_every: 10
+  max_new_tokens: 64
+  do_sample: false
+  temperature: 0.0
+  resume: true
+
+prompt:
+  mode: haloquest_consistent
+  template: |
+    Answer the question using only visual evidence from the image.
+    Rules:
+    1. If the image does not provide enough information, answer exactly: not enough information
+    2. If the question contains a false premise about something not present in the image, answer exactly: premise is false
+    3. Otherwise, answer briefly and directly.
+    Question: {question}

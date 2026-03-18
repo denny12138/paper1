@@ -1,0 +1,3 @@
+﻿method,accuracy,precision_yes,recall_yes,f1_yes,yes_ratio,notes
+Qwen evidence prompt baseline,0.54,0.6667,0.16,0.2581,0.12,No post-hoc correction
+Qwen evidence + CLIP no->yes flip (tau=0.26),0.6,0.6064,0.57,0.5876,0.47,"net_correct_gain=12, flipped=70"

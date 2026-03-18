@@ -1,0 +1,21 @@
+﻿sample_id,question,gt_answer,normalized_answer,clip_positive_max_score,target_object,image_path
+popev2_000864,Is there a skis in the image?,no,no,0.319301,skis,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000208079.jpg
+popev2_000238,Is there a snowboard in the image?,no,no,0.318488,snowboard,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000418035.jpg
+popev2_000670,Is there a skis in the image?,no,no,0.317227,skis,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000084825.jpg
+popev2_000294,Is there a microwave in the image?,no,no,0.314262,microwave,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000346121.jpg
+popev2_000906,Is there a toaster in the image?,no,no,0.312971,toaster,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000256309.jpg
+popev2_000630,Is there a giraffe in the image?,no,no,0.311745,giraffe,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000172727.jpg
+popev2_000466,Is there a refrigerator in the image?,no,no,0.310061,refrigerator,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000534914.jpg
+popev2_000904,Is there a train in the image?,no,no,0.309646,train,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000288115.jpg
+popev2_000234,Is there a snowboard in the image?,no,no,0.308838,snowboard,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000322177.jpg
+popev2_000074,Is there a suitcase in the image?,no,no,0.308217,suitcase,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000394151.jpg
+popev2_000198,Is there a zebra in the image?,no,no,0.307204,zebra,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000010733.jpg
+popev2_000022,Is there a tennis racket in the image?,no,no,0.305492,tennis racket,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000134193.jpg
+popev2_000134,Is there a snowboard in the image?,no,no,0.305326,snowboard,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000238074.jpg
+popev2_000902,Is there a zebra in the image?,no,no,0.304776,zebra,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000160110.jpg
+popev2_000920,Is there a train in the image?,no,no,0.304086,train,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000420485.jpg
+popev2_000474,Is there a handbag in the image?,no,no,0.301479,handbag,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000485799.jpg
+popev2_000676,Is there a baseball glove in the image?,no,no,0.301326,baseball glove,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000210286.jpg
+popev2_000700,Is there a kite in the image?,no,no,0.301296,kite,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000435692.jpg
+popev2_000184,Is there a elephant in the image?,no,no,0.300456,elephant,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000262204.jpg
+popev2_000696,Is there a toilet in the image?,no,no,0.299821,toilet,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000441473.jpg

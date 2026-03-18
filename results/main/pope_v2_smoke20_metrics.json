@@ -1,0 +1,13 @@
+{
+  "total": 20,
+  "tp": 2,
+  "fp": 0,
+  "tn": 10,
+  "fn": 8,
+  "accuracy": 0.6,
+  "precision_yes": 1.0,
+  "recall_yes": 0.2,
+  "f1_yes": 0.3333,
+  "yes_ratio": 0.1,
+  "avg_latency_sec": 0.6221
+}

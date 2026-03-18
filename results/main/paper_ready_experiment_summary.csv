@@ -1,0 +1,6 @@
+﻿dataset_or_setting,method_or_category,main_metric,value,notes
+POPE exploratory eval200,Qwen evidence prompt baseline,accuracy,0.54,No post-hoc correction
+POPE exploratory eval200,Qwen evidence + CLIP no->yes flip (tau=0.26),accuracy,0.6,"net_correct_gain=12, flipped=70"
+HaloQuest eval100,insufficient_context,accuracy,0.9091,total=33
+HaloQuest eval100,false_premises,accuracy,0.0303,total=33
+HaloQuest eval100,visual_challenge,avg_token_f1,0.315,total=34

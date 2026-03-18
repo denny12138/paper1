@@ -1,0 +1,8 @@
+﻿tau,total,baseline_accuracy,coverage,retained_total,filtered_total,retained_accuracy,filtered_wrong,filtered_correct,wrong_total,correct_total,wrong_filtered_rate,correctly_filtered_loss
+0.0,20,0.6,0.45,9,11,0.3333,2,9,8,12,0.25,0.75
+0.05,20,0.6,0.5,10,10,0.4,2,8,8,12,0.25,0.6667
+0.1,20,0.6,0.5,10,10,0.4,2,8,8,12,0.25,0.6667
+0.15,20,0.6,0.55,11,9,0.4545,2,7,8,12,0.25,0.5833
+0.2,20,0.6,0.6,12,8,0.5,2,6,8,12,0.25,0.5
+0.25,20,0.6,0.7,14,6,0.5,1,5,8,12,0.125,0.4167
+0.3,20,0.6,0.7,14,6,0.5,1,5,8,12,0.125,0.4167

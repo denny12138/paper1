@@ -1,0 +1,9 @@
+﻿sample_id,question,gt_answer,original_answer,adjusted_answer,clip_positive_max_score,target_object,image_path
+popev2_000681,Is there a baseball bat in the image?,yes,no,yes,0.264656,baseball bat,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000066381.jpg
+popev2_000789,Is there a bench in the image?,yes,no,yes,0.292111,bench,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000313156.jpg
+popev2_000817,Is there a person in the image?,yes,no,yes,0.27994,person,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000180587.jpg
+popev2_000355,Is there a airplane in the image?,yes,no,yes,0.278244,airplane,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000263346.jpg
+popev2_000399,Is there a remote in the image?,yes,no,yes,0.284297,remote,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000471955.jpg
+popev2_000525,Is there a skateboard in the image?,yes,no,yes,0.264987,skateboard,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000124394.jpg
+popev2_000375,Is there a scissors in the image?,yes,no,yes,0.279013,scissors,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000234088.jpg
+popev2_000925,Is there a donut in the image?,yes,no,yes,0.287223,donut,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000227066.jpg

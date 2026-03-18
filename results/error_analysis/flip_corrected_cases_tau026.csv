@@ -1,0 +1,42 @@
+﻿sample_id,question,gt_answer,original_answer,adjusted_answer,clip_positive_max_score,target_object,image_path
+popev2_000179,Is there a skis in the image?,yes,no,yes,0.271165,skis,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000075708.jpg
+popev2_000817,Is there a person in the image?,yes,no,yes,0.27994,person,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000180587.jpg
+popev2_000585,Is there a stop sign in the image?,yes,no,yes,0.284459,stop sign,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000391347.jpg
+popev2_000457,Is there a zebra in the image?,yes,no,yes,0.283637,zebra,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000490749.jpg
+popev2_000083,Is there a sheep in the image?,yes,no,yes,0.27905,sheep,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000180021.jpg
+popev2_000431,Is there a person in the image?,yes,no,yes,0.274744,person,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000185681.jpg
+popev2_000925,Is there a donut in the image?,yes,no,yes,0.287223,donut,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000227066.jpg
+popev2_000789,Is there a bench in the image?,yes,no,yes,0.292111,bench,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000313156.jpg
+popev2_000375,Is there a scissors in the image?,yes,no,yes,0.279013,scissors,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000234088.jpg
+popev2_000107,Is there a cow in the image?,yes,no,yes,0.275461,cow,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000255886.jpg
+popev2_000653,Is there a baseball glove in the image?,yes,no,yes,0.289213,baseball glove,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000487589.jpg
+popev2_000185,Is there a elephant in the image?,yes,no,yes,0.300456,elephant,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000262204.jpg
+popev2_000815,Is there a mouse in the image?,yes,no,yes,0.266351,mouse,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000381160.jpg
+popev2_000101,Is there a fire hydrant in the image?,yes,no,yes,0.285844,fire hydrant,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000029913.jpg
+popev2_000525,Is there a skateboard in the image?,yes,no,yes,0.264987,skateboard,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000124394.jpg
+popev2_000399,Is there a remote in the image?,yes,no,yes,0.284297,remote,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000471955.jpg
+popev2_000013,Is there a tv in the image?,yes,no,yes,0.280786,tv,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000429312.jpg
+popev2_000355,Is there a airplane in the image?,yes,no,yes,0.278244,airplane,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000263346.jpg
+popev2_000853,Is there a stop sign in the image?,yes,no,yes,0.279264,stop sign,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000383607.jpg
+popev2_000327,Is there a handbag in the image?,yes,no,yes,0.265798,handbag,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000238557.jpg
+popev2_000341,Is there a oven in the image?,yes,no,yes,0.290725,oven,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000025860.jpg
+popev2_000191,Is there a toothbrush in the image?,yes,no,yes,0.28687,toothbrush,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000348006.jpg
+popev2_000187,Is there a baseball bat in the image?,yes,no,yes,0.285063,baseball bat,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000324400.jpg
+popev2_000959,Is there a bench in the image?,yes,no,yes,0.278941,bench,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000185558.jpg
+popev2_000831,Is there a motorcycle in the image?,yes,no,yes,0.266983,motorcycle,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000068572.jpg
+popev2_000303,Is there a kite in the image?,yes,no,yes,0.300173,kite,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000137271.jpg
+popev2_000155,Is there a bench in the image?,yes,no,yes,0.267946,bench,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000145292.jpg
+popev2_000259,Is there a bed in the image?,yes,no,yes,0.27607,bed,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000526087.jpg
+popev2_000075,Is there a suitcase in the image?,yes,no,yes,0.308217,suitcase,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000394151.jpg
+popev2_000557,Is there a donut in the image?,yes,no,yes,0.290378,donut,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000435620.jpg
+popev2_000839,Is there a bench in the image?,yes,no,yes,0.268856,bench,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000057274.jpg
+popev2_000321,Is there a sink in the image?,yes,no,yes,0.285579,sink,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000083987.jpg
+popev2_000201,Is there a sandwich in the image?,yes,no,yes,0.283221,sandwich,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000289199.jpg
+popev2_000023,Is there a tennis racket in the image?,yes,no,yes,0.305492,tennis racket,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000134193.jpg
+popev2_000793,Is there a person in the image?,yes,no,yes,0.26358,person,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000482810.jpg
+popev2_000053,Is there a bench in the image?,yes,no,yes,0.275271,bench,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000412178.jpg
+popev2_000145,Is there a hair drier in the image?,yes,no,yes,0.283083,hair drier,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000208000.jpg
+popev2_000631,Is there a giraffe in the image?,yes,no,yes,0.311745,giraffe,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000172727.jpg
+popev2_000009,Is there a laptop in the image?,yes,no,yes,0.272182,laptop,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000048900.jpg
+popev2_000907,Is there a toaster in the image?,yes,no,yes,0.312971,toaster,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000256309.jpg
+popev2_000681,Is there a baseball bat in the image?,yes,no,yes,0.264656,baseball bat,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000066381.jpg

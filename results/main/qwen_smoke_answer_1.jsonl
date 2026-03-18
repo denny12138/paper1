@@ -1,0 +1,1 @@
+{"sample_id": "popev2_000631", "dataset_name": "pope_v2", "image_path": "D:\\svve_vqa\\data\\pope\\raw\\POPE_official\\POPEv2\\dataset\\images\\images\\000000172727.jpg", "question": "Is there a giraffe in the image?", "gt_answer": "yes", "raw_answer": "No.", "normalized_answer": "no", "model_name": "D:\\hf_models\\Qwen2.5-VL-3B-Instruct", "latency_sec": 1.8968, "error": null}

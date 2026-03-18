@@ -1,0 +1,18 @@
+{
+  "input_path": "D:\\svve_vqa\\data\\pope\\processed\\pope_v2.jsonl",
+  "total_samples": 1000,
+  "missing_image_path": 0,
+  "missing_question": 0,
+  "missing_answer": 0,
+  "invalid_answer": 0,
+  "file_not_exists": 0,
+  "broken_image": 0,
+  "answer_distribution": {
+    "no": 500,
+    "yes": 500
+  },
+  "question_type_distribution": {
+    "yesno": 1000
+  },
+  "bad_cases_preview": []
+}

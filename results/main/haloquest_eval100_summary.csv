@@ -1,0 +1,5 @@
+﻿category,total,score_name,score
+insufficient_context,33,accuracy,0.9091
+false_premises,33,accuracy,0.0303
+visual_challenge,34,accuracy_f1_ge_0.5,0.3235
+visual_challenge,34,avg_token_f1,0.315

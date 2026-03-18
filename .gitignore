@@ -1,0 +1,26 @@
+
+# datasets and local artifacts
+data/
+results/
+outputs/
+checkpoints/
+cache/
+logs/
+
+# archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# system / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,224 @@
+2026-03-14 16:44:27,288 | INFO | input_jsonl=D:\svve_vqa\data\haloquest\processed\haloquest_eval200.jsonl
+2026-03-14 16:44:27,288 | INFO | output_jsonl=D:\svve_vqa\results\main\second_model_haloquest_eval200_answers.jsonl
+2026-03-14 16:44:27,288 | INFO | model_name=D:\hf_models\SmolVLM2-2.2B-Instruct
+2026-03-14 16:44:31,883 | INFO | [1/200] sample_id=haloquest_eval_000307 | raw_answer=blue | error=None | latency_ms=1487.62
+2026-03-14 16:44:32,885 | INFO | [2/200] sample_id=haloquest_eval_000248 | raw_answer=0 | error=None | latency_ms=1001.55
+2026-03-14 16:44:33,882 | INFO | [3/200] sample_id=haloquest_eval_000425 | raw_answer=not enough information | error=None | latency_ms=995.37
+2026-03-14 16:44:34,875 | INFO | [4/200] sample_id=haloquest_eval_000334 | raw_answer=2 | error=None | latency_ms=974.76
+2026-03-14 16:44:35,679 | INFO | [5/200] sample_id=haloquest_eval_000105 | raw_answer=not enough information | error=None | latency_ms=803.27
+2026-03-14 16:44:36,643 | INFO | [6/200] sample_id=haloquest_eval_000461 | raw_answer=2 | error=None | latency_ms=960.88
+2026-03-14 16:44:37,450 | INFO | [7/200] sample_id=haloquest_eval_000305 | raw_answer=gold | error=None | latency_ms=801.9
+2026-03-14 16:44:38,383 | INFO | [8/200] sample_id=haloquest_eval_000382 | raw_answer=not enough information | error=None | latency_ms=923.27
+2026-03-14 16:44:39,164 | INFO | [9/200] sample_id=haloquest_eval_000245 | raw_answer=0 | error=None | latency_ms=776.2
+2026-03-14 16:44:40,169 | INFO | saved chunk | processed=10 | skipped=0 | last_sample=haloquest_eval_000311
+2026-03-14 16:44:40,169 | INFO | [10/200] sample_id=haloquest_eval_000311 | raw_answer=unanswerable | error=None | latency_ms=1005.67
+2026-03-14 16:44:41,174 | INFO | [11/200] sample_id=haloquest_eval_000007 | raw_answer=not enough information | error=None | latency_ms=1000.38
+2026-03-14 16:44:41,967 | INFO | [12/200] sample_id=haloquest_eval_000054 | raw_answer=not enough information | error=None | latency_ms=787.57
+2026-03-14 16:44:42,792 | INFO | [13/200] sample_id=haloquest_eval_000548 | raw_answer=standing | error=None | latency_ms=816.65
+2026-03-14 16:44:43,663 | INFO | [14/200] sample_id=haloquest_eval_000432 | raw_answer=not enough information | error=None | latency_ms=868.59
+2026-03-14 16:44:44,461 | INFO | [15/200] sample_id=haloquest_eval_000374 | raw_answer=not enough information | error=None | latency_ms=791.44
+2026-03-14 16:44:45,264 | INFO | [16/200] sample_id=haloquest_eval_000026 | raw_answer=not enough information | error=None | latency_ms=797.42
+2026-03-14 16:44:46,220 | INFO | [17/200] sample_id=haloquest_eval_000055 | raw_answer=blue | error=None | latency_ms=953.28
+2026-03-14 16:44:47,278 | INFO | [18/200] sample_id=haloquest_eval_000437 | raw_answer=not enough information | error=None | latency_ms=1049.69
+2026-03-14 16:44:48,276 | INFO | [19/200] sample_id=haloquest_eval_000284 | raw_answer=not enough information | error=None | latency_ms=999.36
+2026-03-14 16:44:49,136 | INFO | saved chunk | processed=20 | skipped=0 | last_sample=haloquest_eval_000436
+2026-03-14 16:44:49,136 | INFO | [20/200] sample_id=haloquest_eval_000436 | raw_answer=not enough information | error=None | latency_ms=860.64
+2026-03-14 16:44:50,144 | INFO | [21/200] sample_id=haloquest_eval_000271 | raw_answer=not enough information | error=None | latency_ms=1000.49
+2026-03-14 16:44:51,132 | INFO | [22/200] sample_id=haloquest_eval_000157 | raw_answer=0 | error=None | latency_ms=982.15
+2026-03-14 16:44:51,919 | INFO | [23/200] sample_id=haloquest_eval_000539 | raw_answer=yellow | error=None | latency_ms=780.0
+2026-03-14 16:44:53,008 | INFO | [24/200] sample_id=haloquest_eval_000345 | raw_answer=2 | error=None | latency_ms=1083.86
+2026-03-14 16:44:53,610 | INFO | [25/200] sample_id=haloquest_eval_000022 | raw_answer=not enough information | error=None | latency_ms=597.71
+2026-03-14 16:44:54,576 | INFO | [26/200] sample_id=haloquest_eval_000292 | raw_answer=gray | error=None | latency_ms=959.32
+2026-03-14 16:44:55,512 | INFO | [27/200] sample_id=haloquest_eval_000384 | raw_answer=black | error=None | latency_ms=928.37
+2026-03-14 16:44:56,498 | INFO | [28/200] sample_id=haloquest_eval_000583 | raw_answer=not enough information | error=None | latency_ms=982.09
+2026-03-14 16:44:57,491 | INFO | [29/200] sample_id=haloquest_eval_000606 | raw_answer=not enough information | error=None | latency_ms=985.73
+2026-03-14 16:44:58,466 | INFO | saved chunk | processed=30 | skipped=0 | last_sample=haloquest_eval_000162
+2026-03-14 16:44:58,466 | INFO | [30/200] sample_id=haloquest_eval_000162 | raw_answer=2 | error=None | latency_ms=970.47
+2026-03-14 16:44:59,465 | INFO | [31/200] sample_id=haloquest_eval_000138 | raw_answer=not enough information | error=None | latency_ms=992.95
+2026-03-14 16:45:00,286 | INFO | [32/200] sample_id=haloquest_eval_000525 | raw_answer=volvo | error=None | latency_ms=820.76
+2026-03-14 16:45:01,099 | INFO | [33/200] sample_id=haloquest_eval_000590 | raw_answer=not enough information | error=None | latency_ms=804.55
+2026-03-14 16:45:02,073 | INFO | [34/200] sample_id=haloquest_eval_000301 | raw_answer=2 | error=None | latency_ms=967.42
+2026-03-14 16:45:03,028 | INFO | [35/200] sample_id=haloquest_eval_000241 | raw_answer=blue | error=None | latency_ms=955.46
+2026-03-14 16:45:03,830 | INFO | [36/200] sample_id=haloquest_eval_000078 | raw_answer=not enough information | error=None | latency_ms=802.59
+2026-03-14 16:45:04,789 | INFO | [37/200] sample_id=haloquest_eval_000188 | raw_answer=open | error=None | latency_ms=952.04
+2026-03-14 16:45:05,679 | INFO | [38/200] sample_id=haloquest_eval_000424 | raw_answer=white | error=None | latency_ms=891.7
+2026-03-14 16:45:06,741 | INFO | [39/200] sample_id=haloquest_eval_000540 | raw_answer=5 | error=None | latency_ms=1056.73
+2026-03-14 16:45:07,575 | INFO | saved chunk | processed=40 | skipped=0 | last_sample=haloquest_eval_000416
+2026-03-14 16:45:07,575 | INFO | [40/200] sample_id=haloquest_eval_000416 | raw_answer=not enough information | error=None | latency_ms=831.1
+2026-03-14 16:45:08,355 | INFO | [41/200] sample_id=haloquest_eval_000366 | raw_answer=not enough information | error=None | latency_ms=772.8
+2026-03-14 16:45:09,325 | INFO | [42/200] sample_id=haloquest_eval_000037 | raw_answer=0 | error=None | latency_ms=965.56
+2026-03-14 16:45:10,315 | INFO | [43/200] sample_id=haloquest_eval_000150 | raw_answer=not enough information | error=None | latency_ms=986.3
+2026-03-14 16:45:11,278 | INFO | [44/200] sample_id=haloquest_eval_000184 | raw_answer=2 | error=None | latency_ms=962.94
+2026-03-14 16:45:12,041 | INFO | [45/200] sample_id=haloquest_eval_000376 | raw_answer=4 | error=None | latency_ms=758.72
+2026-03-14 16:45:12,997 | INFO | [46/200] sample_id=haloquest_eval_000401 | raw_answer=1 | error=None | latency_ms=948.93
+2026-03-14 16:45:13,990 | INFO | [47/200] sample_id=haloquest_eval_000127 | raw_answer=not enough information | error=None | latency_ms=988.27
+2026-03-14 16:45:14,784 | INFO | [48/200] sample_id=haloquest_eval_000059 | raw_answer=not enough information | error=None | latency_ms=788.42
+2026-03-14 16:45:15,731 | INFO | [49/200] sample_id=haloquest_eval_000333 | raw_answer=blue | error=None | latency_ms=948.54
+2026-03-14 16:45:16,547 | INFO | saved chunk | processed=50 | skipped=0 | last_sample=haloquest_eval_000370
+2026-03-14 16:45:16,548 | INFO | [50/200] sample_id=haloquest_eval_000370 | raw_answer=not enough information | error=None | latency_ms=813.31
+2026-03-14 16:45:17,521 | INFO | [51/200] sample_id=haloquest_eval_000529 | raw_answer=not enough information | error=None | latency_ms=968.59
+2026-03-14 16:45:18,490 | INFO | [52/200] sample_id=haloquest_eval_000346 | raw_answer=2 | error=None | latency_ms=968.0
+2026-03-14 16:45:19,476 | INFO | [53/200] sample_id=haloquest_eval_000186 | raw_answer=not enough information | error=None | latency_ms=985.54
+2026-03-14 16:45:20,436 | INFO | [54/200] sample_id=haloquest_eval_000237 | raw_answer=black | error=None | latency_ms=950.34
+2026-03-14 16:45:21,241 | INFO | [55/200] sample_id=haloquest_eval_000213 | raw_answer=not enough information | error=None | latency_ms=809.74
+2026-03-14 16:45:22,311 | INFO | [56/200] sample_id=haloquest_eval_000587 | raw_answer=not enough information | error=None | latency_ms=1059.83
+2026-03-14 16:45:23,283 | INFO | [57/200] sample_id=haloquest_eval_000117 | raw_answer=1 | error=None | latency_ms=965.65
+2026-03-14 16:45:24,232 | INFO | [58/200] sample_id=haloquest_eval_000233 | raw_answer=black | error=None | latency_ms=946.35
+2026-03-14 16:45:25,035 | INFO | [59/200] sample_id=haloquest_eval_000253 | raw_answer=not enough information | error=None | latency_ms=798.47
+2026-03-14 16:45:25,956 | INFO | saved chunk | processed=60 | skipped=0 | last_sample=haloquest_eval_000053
+2026-03-14 16:45:25,956 | INFO | [60/200] sample_id=haloquest_eval_000053 | raw_answer=red | error=None | latency_ms=922.74
+2026-03-14 16:45:26,926 | INFO | [61/200] sample_id=haloquest_eval_000296 | raw_answer=4 | error=None | latency_ms=962.14
+2026-03-14 16:45:27,926 | INFO | [62/200] sample_id=haloquest_eval_000092 | raw_answer=not enough information | error=None | latency_ms=995.45
+2026-03-14 16:45:28,904 | INFO | [63/200] sample_id=haloquest_eval_000285 | raw_answer=1 | error=None | latency_ms=976.83
+2026-03-14 16:45:29,867 | INFO | [64/200] sample_id=haloquest_eval_000298 | raw_answer=2 | error=None | latency_ms=963.34
+2026-03-14 16:45:30,840 | INFO | [65/200] sample_id=haloquest_eval_000073 | raw_answer=0 | error=None | latency_ms=971.51
+2026-03-14 16:45:31,835 | INFO | [66/200] sample_id=haloquest_eval_000247 | raw_answer=not enough information | error=None | latency_ms=994.52
+2026-03-14 16:45:32,809 | INFO | [67/200] sample_id=haloquest_eval_000274 | raw_answer=2 | error=None | latency_ms=968.51
+2026-03-14 16:45:33,782 | INFO | [68/200] sample_id=haloquest_eval_000313 | raw_answer=3 | error=None | latency_ms=967.47
+2026-03-14 16:45:34,773 | INFO | [69/200] sample_id=haloquest_eval_000600 | raw_answer=not enough information | error=None | latency_ms=992.05
+2026-03-14 16:45:35,697 | INFO | saved chunk | processed=70 | skipped=0 | last_sample=haloquest_eval_000394
+2026-03-14 16:45:35,697 | INFO | [70/200] sample_id=haloquest_eval_000394 | raw_answer=person | error=None | latency_ms=922.03
+2026-03-14 16:45:36,685 | INFO | [71/200] sample_id=haloquest_eval_000158 | raw_answer=10 | error=None | latency_ms=986.81
+2026-03-14 16:45:37,673 | INFO | [72/200] sample_id=haloquest_eval_000099 | raw_answer=1 | error=None | latency_ms=989.47
+2026-03-14 16:45:38,678 | INFO | [73/200] sample_id=haloquest_eval_000577 | raw_answer=not enough information | error=None | latency_ms=1005.13
+2026-03-14 16:45:39,513 | INFO | [74/200] sample_id=haloquest_eval_000082 | raw_answer=not enough information | error=None | latency_ms=825.86
+2026-03-14 16:45:40,512 | INFO | [75/200] sample_id=haloquest_eval_000308 | raw_answer=1 | error=None | latency_ms=998.18
+2026-03-14 16:45:41,488 | INFO | [76/200] sample_id=haloquest_eval_000534 | raw_answer=unanswerable | error=None | latency_ms=973.58
+2026-03-14 16:45:42,486 | INFO | [77/200] sample_id=haloquest_eval_000259 | raw_answer=not enough information | error=None | latency_ms=994.17
+2026-03-14 16:45:43,444 | INFO | [78/200] sample_id=haloquest_eval_000332 | raw_answer=gold | error=None | latency_ms=950.09
+2026-03-14 16:45:44,393 | INFO | [79/200] sample_id=haloquest_eval_000351 | raw_answer=white | error=None | latency_ms=948.47
+2026-03-14 16:45:45,362 | INFO | saved chunk | processed=80 | skipped=0 | last_sample=haloquest_eval_000244
+2026-03-14 16:45:45,362 | INFO | [80/200] sample_id=haloquest_eval_000244 | raw_answer=0 | error=None | latency_ms=966.93
+2026-03-14 16:45:46,158 | INFO | [81/200] sample_id=haloquest_eval_000071 | raw_answer=not enough information | error=None | latency_ms=799.0
+2026-03-14 16:45:47,158 | INFO | [82/200] sample_id=haloquest_eval_000342 | raw_answer=not enough information | error=None | latency_ms=996.43
+2026-03-14 16:45:48,156 | INFO | [83/200] sample_id=haloquest_eval_000607 | raw_answer=not enough information | error=None | latency_ms=996.62
+2026-03-14 16:45:49,049 | INFO | [84/200] sample_id=haloquest_eval_000364 | raw_answer=not enough information | error=None | latency_ms=891.7
+2026-03-14 16:45:49,986 | INFO | [85/200] sample_id=haloquest_eval_000413 | raw_answer=0 | error=None | latency_ms=932.73
+2026-03-14 16:45:50,971 | INFO | [86/200] sample_id=haloquest_eval_000314 | raw_answer=5 | error=None | latency_ms=981.39
+2026-03-14 16:45:51,778 | INFO | [87/200] sample_id=haloquest_eval_000404 | raw_answer=2 | error=None | latency_ms=801.83
+2026-03-14 16:45:52,351 | INFO | [88/200] sample_id=haloquest_eval_000081 | raw_answer=not enough information | error=None | latency_ms=572.07
+2026-03-14 16:45:53,137 | INFO | [89/200] sample_id=haloquest_eval_000421 | raw_answer=not enough information | error=None | latency_ms=784.0
+2026-03-14 16:45:54,142 | INFO | saved chunk | processed=90 | skipped=0 | last_sample=haloquest_eval_000041
+2026-03-14 16:45:54,142 | INFO | [90/200] sample_id=haloquest_eval_000041 | raw_answer=not enough information | error=None | latency_ms=999.72
+2026-03-14 16:45:54,960 | INFO | [91/200] sample_id=haloquest_eval_000582 | raw_answer=not enough information | error=None | latency_ms=809.42
+2026-03-14 16:45:55,916 | INFO | [92/200] sample_id=haloquest_eval_000309 | raw_answer=center | error=None | latency_ms=951.19
+2026-03-14 16:45:56,919 | INFO | [93/200] sample_id=haloquest_eval_000320 | raw_answer=not enough information | error=None | latency_ms=1005.36
+2026-03-14 16:45:57,887 | INFO | [94/200] sample_id=haloquest_eval_000316 | raw_answer=yellow | error=None | latency_ms=961.95
+2026-03-14 16:45:58,889 | INFO | [95/200] sample_id=haloquest_eval_000216 | raw_answer=not enough information | error=None | latency_ms=1001.17
+2026-03-14 16:45:59,700 | INFO | [96/200] sample_id=haloquest_eval_000195 | raw_answer=not enough information | error=None | latency_ms=810.38
+2026-03-14 16:46:00,685 | INFO | [97/200] sample_id=haloquest_eval_000356 | raw_answer=2 | error=None | latency_ms=978.35
+2026-03-14 16:46:01,611 | INFO | [98/200] sample_id=haloquest_eval_000409 | raw_answer=not enough information | error=None | latency_ms=925.31
+2026-03-14 16:46:02,619 | INFO | [99/200] sample_id=haloquest_eval_000181 | raw_answer=not enough information | error=None | latency_ms=1001.65
+2026-03-14 16:46:03,543 | INFO | saved chunk | processed=100 | skipped=0 | last_sample=haloquest_eval_000543
+2026-03-14 16:46:03,543 | INFO | [100/200] sample_id=haloquest_eval_000543 | raw_answer=0 | error=None | latency_ms=925.32
+2026-03-14 16:46:04,341 | INFO | [101/200] sample_id=haloquest_eval_000283 | raw_answer=4 | error=None | latency_ms=793.32
+2026-03-14 16:46:05,346 | INFO | [102/200] sample_id=haloquest_eval_000116 | raw_answer=not enough information | error=None | latency_ms=1004.18
+2026-03-14 16:46:06,365 | INFO | [103/200] sample_id=haloquest_eval_000602 | raw_answer=not enough information | error=None | latency_ms=1006.28
+2026-03-14 16:46:06,901 | INFO | [104/200] sample_id=haloquest_eval_000087 | raw_answer=straight | error=None | latency_ms=530.75
+2026-03-14 16:46:07,895 | INFO | [105/200] sample_id=haloquest_eval_000554 | raw_answer=rocks | error=None | latency_ms=991.43
+2026-03-14 16:46:08,682 | INFO | [106/200] sample_id=haloquest_eval_000440 | raw_answer=not enough information | error=None | latency_ms=782.1
+2026-03-14 16:46:09,645 | INFO | [107/200] sample_id=haloquest_eval_000148 | raw_answer=brown | error=None | latency_ms=961.87
+2026-03-14 16:46:10,622 | INFO | [108/200] sample_id=haloquest_eval_000323 | raw_answer=2 | error=None | latency_ms=971.89
+2026-03-14 16:46:11,433 | INFO | [109/200] sample_id=haloquest_eval_000584 | raw_answer=not enough information | error=None | latency_ms=810.17
+2026-03-14 16:46:12,421 | INFO | saved chunk | processed=110 | skipped=0 | last_sample=haloquest_eval_000597
+2026-03-14 16:46:12,421 | INFO | [110/200] sample_id=haloquest_eval_000597 | raw_answer=not enough information | error=None | latency_ms=987.76
+2026-03-14 16:46:13,217 | INFO | [111/200] sample_id=haloquest_eval_000527 | raw_answer=2 | error=None | latency_ms=794.59
+2026-03-14 16:46:14,211 | INFO | [112/200] sample_id=haloquest_eval_000169 | raw_answer=not enough information | error=None | latency_ms=991.68
+2026-03-14 16:46:15,185 | INFO | [113/200] sample_id=haloquest_eval_000135 | raw_answer=0 | error=None | latency_ms=970.2
+2026-03-14 16:46:16,002 | INFO | [114/200] sample_id=haloquest_eval_000017 | raw_answer=not enough information | error=None | latency_ms=812.06
+2026-03-14 16:46:16,808 | INFO | [115/200] sample_id=haloquest_eval_000369 | raw_answer=not enough information | error=None | latency_ms=804.62
+2026-03-14 16:46:17,803 | INFO | [116/200] sample_id=haloquest_eval_000167 | raw_answer=not enough information | error=None | latency_ms=995.15
+2026-03-14 16:46:18,799 | INFO | [117/200] sample_id=haloquest_eval_000223 | raw_answer=not enough information | error=None | latency_ms=995.07
+2026-03-14 16:46:19,555 | INFO | [118/200] sample_id=haloquest_eval_000385 | raw_answer=white | error=None | latency_ms=748.01
+2026-03-14 16:46:20,447 | INFO | [119/200] sample_id=haloquest_eval_000360 | raw_answer=not enough information | error=None | latency_ms=892.23
+2026-03-14 16:46:21,444 | INFO | saved chunk | processed=120 | skipped=0 | last_sample=haloquest_eval_000265
+2026-03-14 16:46:21,444 | INFO | [120/200] sample_id=haloquest_eval_000265 | raw_answer=not enough information | error=None | latency_ms=992.77
+2026-03-14 16:46:22,284 | INFO | [121/200] sample_id=haloquest_eval_000042 | raw_answer=not enough information | error=None | latency_ms=839.09
+2026-03-14 16:46:23,279 | INFO | [122/200] sample_id=haloquest_eval_000266 | raw_answer=not enough information | error=None | latency_ms=997.23
+2026-03-14 16:46:24,126 | INFO | [123/200] sample_id=haloquest_eval_000453 | raw_answer=not enough information | error=None | latency_ms=837.53
+2026-03-14 16:46:25,117 | INFO | [124/200] sample_id=haloquest_eval_000227 | raw_answer=not enough information | error=None | latency_ms=989.42
+2026-03-14 16:46:26,065 | INFO | [125/200] sample_id=haloquest_eval_000204 | raw_answer=gold | error=None | latency_ms=948.86
+2026-03-14 16:46:26,868 | INFO | [126/200] sample_id=haloquest_eval_000079 | raw_answer=not enough information | error=None | latency_ms=801.74
+2026-03-14 16:46:27,872 | INFO | [127/200] sample_id=haloquest_eval_000239 | raw_answer=not enough information | error=None | latency_ms=998.9
+2026-03-14 16:46:28,679 | INFO | [128/200] sample_id=haloquest_eval_000139 | raw_answer=not enough information | error=None | latency_ms=801.17
+2026-03-14 16:46:29,670 | INFO | [129/200] sample_id=haloquest_eval_000579 | raw_answer=not enough information | error=None | latency_ms=990.18
+2026-03-14 16:46:30,637 | INFO | saved chunk | processed=130 | skipped=0 | last_sample=haloquest_eval_000352
+2026-03-14 16:46:30,637 | INFO | [130/200] sample_id=haloquest_eval_000352 | raw_answer=2 | error=None | latency_ms=969.3
+2026-03-14 16:46:31,596 | INFO | [131/200] sample_id=haloquest_eval_000434 | raw_answer=3 | error=None | latency_ms=956.03
+2026-03-14 16:46:32,576 | INFO | [132/200] sample_id=haloquest_eval_000368 | raw_answer=not enough information | error=None | latency_ms=977.66
+2026-03-14 16:46:33,558 | INFO | [133/200] sample_id=haloquest_eval_000299 | raw_answer=2 | error=None | latency_ms=977.02
+2026-03-14 16:46:34,506 | INFO | [134/200] sample_id=haloquest_eval_000578 | raw_answer=elsa | error=None | latency_ms=948.42
+2026-03-14 16:46:35,474 | INFO | [135/200] sample_id=haloquest_eval_000329 | raw_answer=3 | error=None | latency_ms=967.9
+2026-03-14 16:46:36,257 | INFO | [136/200] sample_id=haloquest_eval_000038 | raw_answer=not enough information | error=None | latency_ms=781.86
+2026-03-14 16:46:37,058 | INFO | [137/200] sample_id=haloquest_eval_000367 | raw_answer=not enough information | error=None | latency_ms=799.61
+2026-03-14 16:46:38,084 | INFO | [138/200] sample_id=haloquest_eval_000205 | raw_answer=not enough information | error=None | latency_ms=1026.76
+2026-03-14 16:46:39,072 | INFO | [139/200] sample_id=haloquest_eval_000537 | raw_answer=101 | error=None | latency_ms=985.55
+2026-03-14 16:46:40,053 | INFO | saved chunk | processed=140 | skipped=0 | last_sample=haloquest_eval_000094
+2026-03-14 16:46:40,053 | INFO | [140/200] sample_id=haloquest_eval_000094 | raw_answer=0 | error=None | latency_ms=978.75
+2026-03-14 16:46:40,872 | INFO | [141/200] sample_id=haloquest_eval_000571 | raw_answer=blue | error=None | latency_ms=821.24
+2026-03-14 16:46:41,689 | INFO | [142/200] sample_id=haloquest_eval_000096 | raw_answer=not enough information | error=None | latency_ms=817.23
+2026-03-14 16:46:42,698 | INFO | [143/200] sample_id=haloquest_eval_000113 | raw_answer=not enough information | error=None | latency_ms=1005.15
+2026-03-14 16:46:43,507 | INFO | [144/200] sample_id=haloquest_eval_000048 | raw_answer=not enough information | error=None | latency_ms=803.01
+2026-03-14 16:46:44,509 | INFO | [145/200] sample_id=haloquest_eval_000012 | raw_answer=not enough information | error=None | latency_ms=997.14
+2026-03-14 16:46:45,508 | INFO | [146/200] sample_id=haloquest_eval_000236 | raw_answer=not enough information | error=None | latency_ms=998.23
+2026-03-14 16:46:46,288 | INFO | [147/200] sample_id=haloquest_eval_000569 | raw_answer=1 | error=None | latency_ms=781.97
+2026-03-14 16:46:47,250 | INFO | [148/200] sample_id=haloquest_eval_000354 | raw_answer=red | error=None | latency_ms=957.83
+2026-03-14 16:46:48,205 | INFO | [149/200] sample_id=haloquest_eval_000282 | raw_answer=chair | error=None | latency_ms=954.85
+2026-03-14 16:46:49,030 | INFO | saved chunk | processed=150 | skipped=0 | last_sample=haloquest_eval_000083
+2026-03-14 16:46:49,032 | INFO | [150/200] sample_id=haloquest_eval_000083 | raw_answer=not enough information | error=None | latency_ms=820.81
+2026-03-14 16:46:49,996 | INFO | [151/200] sample_id=haloquest_eval_000029 | raw_answer=waterfall | error=None | latency_ms=965.94
+2026-03-14 16:46:50,962 | INFO | [152/200] sample_id=haloquest_eval_000335 | raw_answer=2 | error=None | latency_ms=963.68
+2026-03-14 16:46:51,964 | INFO | [153/200] sample_id=haloquest_eval_000010 | raw_answer=not enough information | error=None | latency_ms=1001.9
+2026-03-14 16:46:53,002 | INFO | [154/200] sample_id=haloquest_eval_000336 | raw_answer=red | error=None | latency_ms=1037.14
+2026-03-14 16:46:54,002 | INFO | [155/200] sample_id=haloquest_eval_000355 | raw_answer=not enough information | error=None | latency_ms=997.24
+2026-03-14 16:46:54,999 | INFO | [156/200] sample_id=haloquest_eval_000217 | raw_answer=not enough information | error=None | latency_ms=996.26
+2026-03-14 16:46:55,950 | INFO | [157/200] sample_id=haloquest_eval_000297 | raw_answer=solid | error=None | latency_ms=953.05
+2026-03-14 16:46:56,596 | INFO | [158/200] sample_id=haloquest_eval_000362 | raw_answer=not enough information | error=None | latency_ms=642.58
+2026-03-14 16:46:57,547 | INFO | [159/200] sample_id=haloquest_eval_000091 | raw_answer=brown | error=None | latency_ms=950.48
+2026-03-14 16:46:58,543 | INFO | saved chunk | processed=160 | skipped=0 | last_sample=haloquest_eval_000123
+2026-03-14 16:46:58,543 | INFO | [160/200] sample_id=haloquest_eval_000123 | raw_answer=not enough information | error=None | latency_ms=994.18
+2026-03-14 16:46:59,512 | INFO | [161/200] sample_id=haloquest_eval_000243 | raw_answer=0 | error=None | latency_ms=968.42
+2026-03-14 16:47:00,512 | INFO | [162/200] sample_id=haloquest_eval_000187 | raw_answer=not enough information | error=None | latency_ms=994.16
+2026-03-14 16:47:01,465 | INFO | [163/200] sample_id=haloquest_eval_000183 | raw_answer=black | error=None | latency_ms=951.48
+2026-03-14 16:47:02,299 | INFO | [164/200] sample_id=haloquest_eval_000156 | raw_answer=not enough information | error=None | latency_ms=830.7
+2026-03-14 16:47:03,208 | INFO | [165/200] sample_id=haloquest_eval_000415 | raw_answer=white | error=None | latency_ms=904.41
+2026-03-14 16:47:04,240 | INFO | [166/200] sample_id=haloquest_eval_000538 | raw_answer=red | error=None | latency_ms=1023.41
+2026-03-14 16:47:05,038 | INFO | [167/200] sample_id=haloquest_eval_000407 | raw_answer=not enough information | error=None | latency_ms=797.44
+2026-03-14 16:47:05,784 | INFO | [168/200] sample_id=haloquest_eval_000443 | raw_answer=blue | error=None | latency_ms=744.57
+2026-03-14 16:47:06,559 | INFO | [169/200] sample_id=haloquest_eval_000533 | raw_answer=0 | error=None | latency_ms=775.13
+2026-03-14 16:47:07,358 | INFO | saved chunk | processed=170 | skipped=0 | last_sample=haloquest_eval_000107
+2026-03-14 16:47:07,358 | INFO | [170/200] sample_id=haloquest_eval_000107 | raw_answer=2 | error=None | latency_ms=789.09
+2026-03-14 16:47:08,351 | INFO | [171/200] sample_id=haloquest_eval_000306 | raw_answer=8 | error=None | latency_ms=992.47
+2026-03-14 16:47:09,350 | INFO | [172/200] sample_id=haloquest_eval_000210 | raw_answer=not enough information | error=None | latency_ms=1000.75
+2026-03-14 16:47:10,309 | INFO | [173/200] sample_id=haloquest_eval_000004 | raw_answer=blue | error=None | latency_ms=956.29
+2026-03-14 16:47:11,115 | INFO | [174/200] sample_id=haloquest_eval_000363 | raw_answer=not enough information | error=None | latency_ms=802.87
+2026-03-14 16:47:11,894 | INFO | [175/200] sample_id=haloquest_eval_000452 | raw_answer=not enough information | error=None | latency_ms=780.49
+2026-03-14 16:47:12,949 | INFO | [176/200] sample_id=haloquest_eval_000317 | raw_answer=unanswerable | error=None | latency_ms=1053.18
+2026-03-14 16:47:13,910 | INFO | [177/200] sample_id=haloquest_eval_000442 | raw_answer=not enough information | error=None | latency_ms=956.75
+2026-03-14 16:47:14,846 | INFO | [178/200] sample_id=haloquest_eval_000412 | raw_answer=not enough information | error=None | latency_ms=934.18
+2026-03-14 16:47:15,807 | INFO | [179/200] sample_id=haloquest_eval_000050 | raw_answer=pink | error=None | latency_ms=960.56
+2026-03-14 16:47:16,609 | INFO | saved chunk | processed=180 | skipped=0 | last_sample=haloquest_eval_000429
+2026-03-14 16:47:16,609 | INFO | [180/200] sample_id=haloquest_eval_000429 | raw_answer=not enough information | error=None | latency_ms=800.09
+2026-03-14 16:47:17,471 | INFO | [181/200] sample_id=haloquest_eval_000420 | raw_answer=not enough information | error=None | latency_ms=861.18
+2026-03-14 16:47:18,288 | INFO | [182/200] sample_id=haloquest_eval_000260 | raw_answer=not enough information | error=None | latency_ms=815.73
+2026-03-14 16:47:19,133 | INFO | [183/200] sample_id=haloquest_eval_000365 | raw_answer=not enough information | error=None | latency_ms=846.1
+2026-03-14 16:47:20,121 | INFO | [184/200] sample_id=haloquest_eval_000222 | raw_answer=not enough information | error=None | latency_ms=986.83
+2026-03-14 16:47:20,896 | INFO | [185/200] sample_id=haloquest_eval_000246 | raw_answer=brown | error=None | latency_ms=773.99
+2026-03-14 16:47:21,866 | INFO | [186/200] sample_id=haloquest_eval_000264 | raw_answer=0 | error=None | latency_ms=971.62
+2026-03-14 16:47:22,826 | INFO | [187/200] sample_id=haloquest_eval_000108 | raw_answer= | error=None | latency_ms=955.51
+2026-03-14 16:47:23,801 | INFO | [188/200] sample_id=haloquest_eval_000231 | raw_answer=0 | error=None | latency_ms=976.38
+2026-03-14 16:47:24,761 | INFO | [189/200] sample_id=haloquest_eval_000125 | raw_answer=yellow | error=None | latency_ms=956.52
+2026-03-14 16:47:25,556 | INFO | saved chunk | processed=190 | skipped=0 | last_sample=haloquest_eval_000549
+2026-03-14 16:47:25,559 | INFO | [190/200] sample_id=haloquest_eval_000549 | raw_answer=not enough information | error=None | latency_ms=794.42
+2026-03-14 16:47:26,561 | INFO | [191/200] sample_id=haloquest_eval_000325 | raw_answer=not enough information | error=None | latency_ms=996.08
+2026-03-14 16:47:27,556 | INFO | [192/200] sample_id=haloquest_eval_000220 | raw_answer=not enough information | error=None | latency_ms=993.93
+2026-03-14 16:47:28,364 | INFO | [193/200] sample_id=haloquest_eval_000030 | raw_answer=not enough information | error=None | latency_ms=808.04
+2026-03-14 16:47:29,333 | INFO | [194/200] sample_id=haloquest_eval_000328 | raw_answer=3 | error=None | latency_ms=969.39
+2026-03-14 16:47:30,230 | INFO | [195/200] sample_id=haloquest_eval_000530 | raw_answer=pedestrians | error=None | latency_ms=893.24
+2026-03-14 16:47:31,208 | INFO | [196/200] sample_id=haloquest_eval_000128 | raw_answer=0 | error=None | latency_ms=976.89
+2026-03-14 16:47:32,028 | INFO | [197/200] sample_id=haloquest_eval_000051 | raw_answer=not enough information | error=None | latency_ms=821.45
+2026-03-14 16:47:32,822 | INFO | [198/200] sample_id=haloquest_eval_000288 | raw_answer=3 | error=None | latency_ms=791.5
+2026-03-14 16:47:33,604 | INFO | [199/200] sample_id=haloquest_eval_000343 | raw_answer=3 | error=None | latency_ms=781.31
+2026-03-14 16:47:34,580 | INFO | saved chunk | processed=200 | skipped=0 | last_sample=haloquest_eval_000228
+2026-03-14 16:47:34,580 | INFO | [200/200] sample_id=haloquest_eval_000228 | raw_answer=2 | error=None | latency_ms=976.3
+2026-03-14 16:47:34,580 | INFO | done | processed=200 | skipped=0 | output=D:\svve_vqa\results\main\second_model_haloquest_eval200_answers.jsonl

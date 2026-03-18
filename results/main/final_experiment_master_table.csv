@@ -1,0 +1,7 @@
+﻿experiment_block,setting,main_metric,value,notes
+HaloQuest eval200,insufficient_context,accuracy,0.9394,total=66
+HaloQuest eval200,false_premises,accuracy,0.0294,total=68
+HaloQuest eval200,visual_challenge,avg_token_f1,0.2574,total=66
+HallusionBench subset90 prompt ablation,baseline,accuracy,0.5833,"yes_rate=0.7833, uncertain_rate=0.0167, pred={'0': 12, '1': 47, '2': 1}"
+HallusionBench subset90 prompt ablation,uncertain_strict,accuracy,0.5167,"yes_rate=0.8333, uncertain_rate=0.0667, pred={'0': 6, '1': 50, '2': 4}"
+HallusionBench subset90 prompt ablation,uncertain_permissive,accuracy,0.35,"yes_rate=0.5333, uncertain_rate=0.4667, pred={'2': 28, '1': 32}"

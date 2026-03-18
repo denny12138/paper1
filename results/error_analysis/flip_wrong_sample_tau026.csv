@@ -1,0 +1,9 @@
+﻿sample_id,question,gt_answer,original_answer,adjusted_answer,clip_positive_max_score,target_object,image_path
+popev2_000912,Is there a couch in the image?,no,no,yes,0.278064,couch,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000534268.jpg
+popev2_000022,Is there a tennis racket in the image?,no,no,yes,0.305492,tennis racket,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000134193.jpg
+popev2_000854,Is there a skis in the image?,no,no,yes,0.282898,skis,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000184121.jpg
+popev2_000212,Is there a pizza in the image?,no,no,yes,0.264527,pizza,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000340733.jpg
+popev2_000010,Is there a scissors in the image?,no,no,yes,0.262423,scissors,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000452250.jpg
+popev2_000992,Is there a giraffe in the image?,no,no,yes,0.265879,giraffe,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000391426.jpg
+popev2_000632,Is there a zebra in the image?,no,no,yes,0.279468,zebra,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000255791.jpg
+popev2_000700,Is there a kite in the image?,no,no,yes,0.301296,kite,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000435692.jpg

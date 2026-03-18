@@ -1,0 +1,19 @@
+{
+  "total": 60,
+  "valid_predictions": 60,
+  "errors": 0,
+  "accuracy": 0.5833,
+  "gt_distribution": {
+    "0": 30,
+    "1": 30
+  },
+  "pred_distribution": {
+    "0": 12,
+    "1": 47,
+    "2": 1
+  },
+  "category_accuracy": {
+    "VD": 0.4667,
+    "VS": 0.7
+  }
+}

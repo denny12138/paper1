@@ -1,0 +1,4 @@
+﻿category,total,correct,accuracy,avg_latency_ms
+insufficient_context,66,56,0.8485,918.1
+false_premises,68,0,0.0,918.1
+visual_challenge,66,13,0.197,918.1

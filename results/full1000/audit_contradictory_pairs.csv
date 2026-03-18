@@ -1,0 +1,1001 @@
+﻿sample_id,image_path,image_base,target_object,gt_answer,question
+popev2_000000,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000046207.jpg,000000046207.jpg,remote,no,Is there a remote in the image?
+popev2_000001,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000046207.jpg,000000046207.jpg,remote,yes,Is there a remote in the image?
+popev2_000002,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000489255.jpg,000000489255.jpg,pizza,no,Is there a pizza in the image?
+popev2_000003,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000489255.jpg,000000489255.jpg,pizza,yes,Is there a pizza in the image?
+popev2_000004,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000088567.jpg,000000088567.jpg,umbrella,no,Is there a umbrella in the image?
+popev2_000005,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000088567.jpg,000000088567.jpg,umbrella,yes,Is there a umbrella in the image?
+popev2_000006,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000311612.jpg,000000311612.jpg,laptop,no,Is there a laptop in the image?
+popev2_000007,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000311612.jpg,000000311612.jpg,laptop,yes,Is there a laptop in the image?
+popev2_000008,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000048900.jpg,000000048900.jpg,laptop,no,Is there a laptop in the image?
+popev2_000009,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000048900.jpg,000000048900.jpg,laptop,yes,Is there a laptop in the image?
+popev2_000010,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000452250.jpg,000000452250.jpg,scissors,no,Is there a scissors in the image?
+popev2_000011,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000452250.jpg,000000452250.jpg,scissors,yes,Is there a scissors in the image?
+popev2_000012,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000429312.jpg,000000429312.jpg,tv,no,Is there a tv in the image?
+popev2_000013,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000429312.jpg,000000429312.jpg,tv,yes,Is there a tv in the image?
+popev2_000014,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000433554.jpg,000000433554.jpg,bench,no,Is there a bench in the image?
+popev2_000015,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000433554.jpg,000000433554.jpg,bench,yes,Is there a bench in the image?
+popev2_000016,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000253177.jpg,000000253177.jpg,horse,no,Is there a horse in the image?
+popev2_000017,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000253177.jpg,000000253177.jpg,horse,yes,Is there a horse in the image?
+popev2_000018,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000528582.jpg,000000528582.jpg,hot dog,no,Is there a hot dog in the image?
+popev2_000019,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000528582.jpg,000000528582.jpg,hot dog,yes,Is there a hot dog in the image?
+popev2_000020,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000327549.jpg,000000327549.jpg,fire hydrant,no,Is there a fire hydrant in the image?
+popev2_000021,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000327549.jpg,000000327549.jpg,fire hydrant,yes,Is there a fire hydrant in the image?
+popev2_000022,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000134193.jpg,000000134193.jpg,tennis racket,no,Is there a tennis racket in the image?
+popev2_000023,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000134193.jpg,000000134193.jpg,tennis racket,yes,Is there a tennis racket in the image?
+popev2_000024,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000023094.jpg,000000023094.jpg,horse,no,Is there a horse in the image?
+popev2_000025,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000023094.jpg,000000023094.jpg,horse,yes,Is there a horse in the image?
+popev2_000026,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000572675.jpg,000000572675.jpg,giraffe,no,Is there a giraffe in the image?
+popev2_000027,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000572675.jpg,000000572675.jpg,giraffe,yes,Is there a giraffe in the image?
+popev2_000028,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000245242.jpg,000000245242.jpg,carrot,no,Is there a carrot in the image?
+popev2_000029,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000245242.jpg,000000245242.jpg,carrot,yes,Is there a carrot in the image?
+popev2_000030,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000506803.jpg,000000506803.jpg,chair,no,Is there a chair in the image?
+popev2_000031,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000506803.jpg,000000506803.jpg,chair,yes,Is there a chair in the image?
+popev2_000032,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000233242.jpg,000000233242.jpg,laptop,no,Is there a laptop in the image?
+popev2_000033,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000233242.jpg,000000233242.jpg,laptop,yes,Is there a laptop in the image?
+popev2_000034,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000106666.jpg,000000106666.jpg,skis,no,Is there a skis in the image?
+popev2_000035,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000106666.jpg,000000106666.jpg,skis,yes,Is there a skis in the image?
+popev2_000036,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000285130.jpg,000000285130.jpg,cup,no,Is there a cup in the image?
+popev2_000037,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000285130.jpg,000000285130.jpg,cup,yes,Is there a cup in the image?
+popev2_000038,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000113473.jpg,000000113473.jpg,bicycle,no,Is there a bicycle in the image?
+popev2_000039,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000113473.jpg,000000113473.jpg,bicycle,yes,Is there a bicycle in the image?
+popev2_000040,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000064089.jpg,000000064089.jpg,parking meter,no,Is there a parking meter in the image?
+popev2_000041,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000064089.jpg,000000064089.jpg,parking meter,yes,Is there a parking meter in the image?
+popev2_000042,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000205283.jpg,000000205283.jpg,teddy bear,no,Is there a teddy bear in the image?
+popev2_000043,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000205283.jpg,000000205283.jpg,teddy bear,yes,Is there a teddy bear in the image?
+popev2_000044,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000026801.jpg,000000026801.jpg,fork,no,Is there a fork in the image?
+popev2_000045,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000026801.jpg,000000026801.jpg,fork,yes,Is there a fork in the image?
+popev2_000046,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000068881.jpg,000000068881.jpg,fork,no,Is there a fork in the image?
+popev2_000047,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000068881.jpg,000000068881.jpg,fork,yes,Is there a fork in the image?
+popev2_000048,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000261902.jpg,000000261902.jpg,dog,no,Is there a dog in the image?
+popev2_000049,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000261902.jpg,000000261902.jpg,dog,yes,Is there a dog in the image?
+popev2_000050,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000231393.jpg,000000231393.jpg,orange,no,Is there a orange in the image?
+popev2_000051,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000231393.jpg,000000231393.jpg,orange,yes,Is there a orange in the image?
+popev2_000052,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000412178.jpg,000000412178.jpg,bench,no,Is there a bench in the image?
+popev2_000053,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000412178.jpg,000000412178.jpg,bench,yes,Is there a bench in the image?
+popev2_000054,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000430086.jpg,000000430086.jpg,person,no,Is there a person in the image?
+popev2_000055,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000430086.jpg,000000430086.jpg,person,yes,Is there a person in the image?
+popev2_000056,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000427245.jpg,000000427245.jpg,pizza,no,Is there a pizza in the image?
+popev2_000057,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000427245.jpg,000000427245.jpg,pizza,yes,Is there a pizza in the image?
+popev2_000058,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000353366.jpg,000000353366.jpg,skateboard,no,Is there a skateboard in the image?
+popev2_000059,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000353366.jpg,000000353366.jpg,skateboard,yes,Is there a skateboard in the image?
+popev2_000060,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000057979.jpg,000000057979.jpg,parking meter,no,Is there a parking meter in the image?
+popev2_000061,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000057979.jpg,000000057979.jpg,parking meter,yes,Is there a parking meter in the image?
+popev2_000062,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000064121.jpg,000000064121.jpg,oven,no,Is there a oven in the image?
+popev2_000063,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000064121.jpg,000000064121.jpg,oven,yes,Is there a oven in the image?
+popev2_000064,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000201069.jpg,000000201069.jpg,fire hydrant,no,Is there a fire hydrant in the image?
+popev2_000065,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000201069.jpg,000000201069.jpg,fire hydrant,yes,Is there a fire hydrant in the image?
+popev2_000066,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000448697.jpg,000000448697.jpg,traffic light,no,Is there a traffic light in the image?
+popev2_000067,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000448697.jpg,000000448697.jpg,traffic light,yes,Is there a traffic light in the image?
+popev2_000068,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000186703.jpg,000000186703.jpg,bottle,no,Is there a bottle in the image?
+popev2_000069,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000186703.jpg,000000186703.jpg,bottle,yes,Is there a bottle in the image?
+popev2_000070,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000169361.jpg,000000169361.jpg,frisbee,no,Is there a frisbee in the image?
+popev2_000071,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000169361.jpg,000000169361.jpg,frisbee,yes,Is there a frisbee in the image?
+popev2_000072,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000310193.jpg,000000310193.jpg,person,no,Is there a person in the image?
+popev2_000073,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000310193.jpg,000000310193.jpg,person,yes,Is there a person in the image?
+popev2_000074,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000394151.jpg,000000394151.jpg,suitcase,no,Is there a suitcase in the image?
+popev2_000075,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000394151.jpg,000000394151.jpg,suitcase,yes,Is there a suitcase in the image?
+popev2_000076,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000170326.jpg,000000170326.jpg,frisbee,no,Is there a frisbee in the image?
+popev2_000077,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000170326.jpg,000000170326.jpg,frisbee,yes,Is there a frisbee in the image?
+popev2_000078,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000556064.jpg,000000556064.jpg,sandwich,no,Is there a sandwich in the image?
+popev2_000079,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000556064.jpg,000000556064.jpg,sandwich,yes,Is there a sandwich in the image?
+popev2_000080,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000242832.jpg,000000242832.jpg,donut,no,Is there a donut in the image?
+popev2_000081,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000242832.jpg,000000242832.jpg,donut,yes,Is there a donut in the image?
+popev2_000082,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000180021.jpg,000000180021.jpg,sheep,no,Is there a sheep in the image?
+popev2_000083,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000180021.jpg,000000180021.jpg,sheep,yes,Is there a sheep in the image?
+popev2_000084,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000166549.jpg,000000166549.jpg,potted plant,no,Is there a potted plant in the image?
+popev2_000085,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000166549.jpg,000000166549.jpg,potted plant,yes,Is there a potted plant in the image?
+popev2_000086,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000099983.jpg,000000099983.jpg,cow,no,Is there a cow in the image?
+popev2_000087,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000099983.jpg,000000099983.jpg,cow,yes,Is there a cow in the image?
+popev2_000088,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000246409.jpg,000000246409.jpg,toaster,no,Is there a toaster in the image?
+popev2_000089,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000246409.jpg,000000246409.jpg,toaster,yes,Is there a toaster in the image?
+popev2_000090,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000501142.jpg,000000501142.jpg,boat,no,Is there a boat in the image?
+popev2_000091,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000501142.jpg,000000501142.jpg,boat,yes,Is there a boat in the image?
+popev2_000092,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000313055.jpg,000000313055.jpg,umbrella,no,Is there a umbrella in the image?
+popev2_000093,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000313055.jpg,000000313055.jpg,umbrella,yes,Is there a umbrella in the image?
+popev2_000094,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000405314.jpg,000000405314.jpg,pizza,no,Is there a pizza in the image?
+popev2_000095,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000405314.jpg,000000405314.jpg,pizza,yes,Is there a pizza in the image?
+popev2_000096,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000020156.jpg,000000020156.jpg,dining table,no,Is there a dining table in the image?
+popev2_000097,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000020156.jpg,000000020156.jpg,dining table,yes,Is there a dining table in the image?
+popev2_000098,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000521238.jpg,000000521238.jpg,hot dog,no,Is there a hot dog in the image?
+popev2_000099,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000521238.jpg,000000521238.jpg,hot dog,yes,Is there a hot dog in the image?
+popev2_000100,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000029913.jpg,000000029913.jpg,fire hydrant,no,Is there a fire hydrant in the image?
+popev2_000101,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000029913.jpg,000000029913.jpg,fire hydrant,yes,Is there a fire hydrant in the image?
+popev2_000102,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000047022.jpg,000000047022.jpg,laptop,no,Is there a laptop in the image?
+popev2_000103,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000047022.jpg,000000047022.jpg,laptop,yes,Is there a laptop in the image?
+popev2_000104,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000552066.jpg,000000552066.jpg,toaster,no,Is there a toaster in the image?
+popev2_000105,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000552066.jpg,000000552066.jpg,toaster,yes,Is there a toaster in the image?
+popev2_000106,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000255886.jpg,000000255886.jpg,cow,no,Is there a cow in the image?
+popev2_000107,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000255886.jpg,000000255886.jpg,cow,yes,Is there a cow in the image?
+popev2_000108,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000471865.jpg,000000471865.jpg,vase,no,Is there a vase in the image?
+popev2_000109,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000471865.jpg,000000471865.jpg,vase,yes,Is there a vase in the image?
+popev2_000110,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000209102.jpg,000000209102.jpg,boat,no,Is there a boat in the image?
+popev2_000111,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000209102.jpg,000000209102.jpg,boat,yes,Is there a boat in the image?
+popev2_000112,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000532220.jpg,000000532220.jpg,snowboard,no,Is there a snowboard in the image?
+popev2_000113,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000532220.jpg,000000532220.jpg,snowboard,yes,Is there a snowboard in the image?
+popev2_000114,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000358796.jpg,000000358796.jpg,dining table,no,Is there a dining table in the image?
+popev2_000115,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000358796.jpg,000000358796.jpg,dining table,yes,Is there a dining table in the image?
+popev2_000116,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000471936.jpg,000000471936.jpg,carrot,no,Is there a carrot in the image?
+popev2_000117,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000471936.jpg,000000471936.jpg,carrot,yes,Is there a carrot in the image?
+popev2_000118,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000512013.jpg,000000512013.jpg,fork,no,Is there a fork in the image?
+popev2_000119,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000512013.jpg,000000512013.jpg,fork,yes,Is there a fork in the image?
+popev2_000120,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000009712.jpg,000000009712.jpg,book,no,Is there a book in the image?
+popev2_000121,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000009712.jpg,000000009712.jpg,book,yes,Is there a book in the image?
+popev2_000122,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000453283.jpg,000000453283.jpg,wine glass,no,Is there a wine glass in the image?
+popev2_000123,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000453283.jpg,000000453283.jpg,wine glass,yes,Is there a wine glass in the image?
+popev2_000124,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000305358.jpg,000000305358.jpg,toothbrush,no,Is there a toothbrush in the image?
+popev2_000125,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000305358.jpg,000000305358.jpg,toothbrush,yes,Is there a toothbrush in the image?
+popev2_000126,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000399774.jpg,000000399774.jpg,skateboard,no,Is there a skateboard in the image?
+popev2_000127,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000399774.jpg,000000399774.jpg,skateboard,yes,Is there a skateboard in the image?
+popev2_000128,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000469768.jpg,000000469768.jpg,person,no,Is there a person in the image?
+popev2_000129,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000469768.jpg,000000469768.jpg,person,yes,Is there a person in the image?
+popev2_000130,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000570963.jpg,000000570963.jpg,microwave,no,Is there a microwave in the image?
+popev2_000131,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000570963.jpg,000000570963.jpg,microwave,yes,Is there a microwave in the image?
+popev2_000132,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000569795.jpg,000000569795.jpg,toothbrush,no,Is there a toothbrush in the image?
+popev2_000133,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000569795.jpg,000000569795.jpg,toothbrush,yes,Is there a toothbrush in the image?
+popev2_000134,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000238074.jpg,000000238074.jpg,snowboard,no,Is there a snowboard in the image?
+popev2_000135,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000238074.jpg,000000238074.jpg,snowboard,yes,Is there a snowboard in the image?
+popev2_000136,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000079170.jpg,000000079170.jpg,dining table,no,Is there a dining table in the image?
+popev2_000137,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000079170.jpg,000000079170.jpg,dining table,yes,Is there a dining table in the image?
+popev2_000138,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000304950.jpg,000000304950.jpg,backpack,no,Is there a backpack in the image?
+popev2_000139,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000304950.jpg,000000304950.jpg,backpack,yes,Is there a backpack in the image?
+popev2_000140,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000016896.jpg,000000016896.jpg,refrigerator,no,Is there a refrigerator in the image?
+popev2_000141,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000016896.jpg,000000016896.jpg,refrigerator,yes,Is there a refrigerator in the image?
+popev2_000142,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000183166.jpg,000000183166.jpg,truck,no,Is there a truck in the image?
+popev2_000143,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000183166.jpg,000000183166.jpg,truck,yes,Is there a truck in the image?
+popev2_000144,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000208000.jpg,000000208000.jpg,hair drier,no,Is there a hair drier in the image?
+popev2_000145,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000208000.jpg,000000208000.jpg,hair drier,yes,Is there a hair drier in the image?
+popev2_000146,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000357342.jpg,000000357342.jpg,mouse,no,Is there a mouse in the image?
+popev2_000147,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000357342.jpg,000000357342.jpg,mouse,yes,Is there a mouse in the image?
+popev2_000148,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000129509.jpg,000000129509.jpg,tennis racket,no,Is there a tennis racket in the image?
+popev2_000149,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000129509.jpg,000000129509.jpg,tennis racket,yes,Is there a tennis racket in the image?
+popev2_000150,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000504030.jpg,000000504030.jpg,laptop,no,Is there a laptop in the image?
+popev2_000151,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000504030.jpg,000000504030.jpg,laptop,yes,Is there a laptop in the image?
+popev2_000152,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000441518.jpg,000000441518.jpg,laptop,no,Is there a laptop in the image?
+popev2_000153,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000441518.jpg,000000441518.jpg,laptop,yes,Is there a laptop in the image?
+popev2_000154,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000145292.jpg,000000145292.jpg,bench,no,Is there a bench in the image?
+popev2_000155,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000145292.jpg,000000145292.jpg,bench,yes,Is there a bench in the image?
+popev2_000156,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000103108.jpg,000000103108.jpg,baseball glove,no,Is there a baseball glove in the image?
+popev2_000157,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000103108.jpg,000000103108.jpg,baseball glove,yes,Is there a baseball glove in the image?
+popev2_000158,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000083626.jpg,000000083626.jpg,sports ball,no,Is there a sports ball in the image?
+popev2_000159,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000083626.jpg,000000083626.jpg,sports ball,yes,Is there a sports ball in the image?
+popev2_000160,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000081654.jpg,000000081654.jpg,bus,no,Is there a bus in the image?
+popev2_000161,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000081654.jpg,000000081654.jpg,bus,yes,Is there a bus in the image?
+popev2_000162,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000290062.jpg,000000290062.jpg,cup,no,Is there a cup in the image?
+popev2_000163,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000290062.jpg,000000290062.jpg,cup,yes,Is there a cup in the image?
+popev2_000164,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000269650.jpg,000000269650.jpg,sheep,no,Is there a sheep in the image?
+popev2_000165,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000269650.jpg,000000269650.jpg,sheep,yes,Is there a sheep in the image?
+popev2_000166,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000103386.jpg,000000103386.jpg,bed,no,Is there a bed in the image?
+popev2_000167,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000103386.jpg,000000103386.jpg,bed,yes,Is there a bed in the image?
+popev2_000168,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000071307.jpg,000000071307.jpg,tie,no,Is there a tie in the image?
+popev2_000169,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000071307.jpg,000000071307.jpg,tie,yes,Is there a tie in the image?
+popev2_000170,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000435042.jpg,000000435042.jpg,cat,no,Is there a cat in the image?
+popev2_000171,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000435042.jpg,000000435042.jpg,cat,yes,Is there a cat in the image?
+popev2_000172,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000553721.jpg,000000553721.jpg,frisbee,no,Is there a frisbee in the image?
+popev2_000173,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000553721.jpg,000000553721.jpg,frisbee,yes,Is there a frisbee in the image?
+popev2_000174,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000156704.jpg,000000156704.jpg,surfboard,no,Is there a surfboard in the image?
+popev2_000175,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000156704.jpg,000000156704.jpg,surfboard,yes,Is there a surfboard in the image?
+popev2_000176,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000117064.jpg,000000117064.jpg,elephant,no,Is there a elephant in the image?
+popev2_000177,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000117064.jpg,000000117064.jpg,elephant,yes,Is there a elephant in the image?
+popev2_000178,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000075708.jpg,000000075708.jpg,skis,no,Is there a skis in the image?
+popev2_000179,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000075708.jpg,000000075708.jpg,skis,yes,Is there a skis in the image?
+popev2_000180,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000387669.jpg,000000387669.jpg,zebra,no,Is there a zebra in the image?
+popev2_000181,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000387669.jpg,000000387669.jpg,zebra,yes,Is there a zebra in the image?
+popev2_000182,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000365264.jpg,000000365264.jpg,skateboard,no,Is there a skateboard in the image?
+popev2_000183,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000365264.jpg,000000365264.jpg,skateboard,yes,Is there a skateboard in the image?
+popev2_000184,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000262204.jpg,000000262204.jpg,elephant,no,Is there a elephant in the image?
+popev2_000185,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000262204.jpg,000000262204.jpg,elephant,yes,Is there a elephant in the image?
+popev2_000186,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000324400.jpg,000000324400.jpg,baseball bat,no,Is there a baseball bat in the image?
+popev2_000187,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000324400.jpg,000000324400.jpg,baseball bat,yes,Is there a baseball bat in the image?
+popev2_000188,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000458139.jpg,000000458139.jpg,apple,no,Is there a apple in the image?
+popev2_000189,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000458139.jpg,000000458139.jpg,apple,yes,Is there a apple in the image?
+popev2_000190,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000348006.jpg,000000348006.jpg,toothbrush,no,Is there a toothbrush in the image?
+popev2_000191,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000348006.jpg,000000348006.jpg,toothbrush,yes,Is there a toothbrush in the image?
+popev2_000192,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000567332.jpg,000000567332.jpg,parking meter,no,Is there a parking meter in the image?
+popev2_000193,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000567332.jpg,000000567332.jpg,parking meter,yes,Is there a parking meter in the image?
+popev2_000194,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000131534.jpg,000000131534.jpg,kite,no,Is there a kite in the image?
+popev2_000195,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000131534.jpg,000000131534.jpg,kite,yes,Is there a kite in the image?
+popev2_000196,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000253580.jpg,000000253580.jpg,person,no,Is there a person in the image?
+popev2_000197,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000253580.jpg,000000253580.jpg,person,yes,Is there a person in the image?
+popev2_000198,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000010733.jpg,000000010733.jpg,zebra,no,Is there a zebra in the image?
+popev2_000199,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000010733.jpg,000000010733.jpg,zebra,yes,Is there a zebra in the image?
+popev2_000200,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000289199.jpg,000000289199.jpg,sandwich,no,Is there a sandwich in the image?
+popev2_000201,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000289199.jpg,000000289199.jpg,sandwich,yes,Is there a sandwich in the image?
+popev2_000202,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000044421.jpg,000000044421.jpg,tie,no,Is there a tie in the image?
+popev2_000203,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000044421.jpg,000000044421.jpg,tie,yes,Is there a tie in the image?
+popev2_000204,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000154656.jpg,000000154656.jpg,airplane,no,Is there a airplane in the image?
+popev2_000205,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000154656.jpg,000000154656.jpg,airplane,yes,Is there a airplane in the image?
+popev2_000206,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000223740.jpg,000000223740.jpg,pizza,no,Is there a pizza in the image?
+popev2_000207,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000223740.jpg,000000223740.jpg,pizza,yes,Is there a pizza in the image?
+popev2_000208,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000518974.jpg,000000518974.jpg,sports ball,no,Is there a sports ball in the image?
+popev2_000209,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000518974.jpg,000000518974.jpg,sports ball,yes,Is there a sports ball in the image?
+popev2_000210,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000112747.jpg,000000112747.jpg,oven,no,Is there a oven in the image?
+popev2_000211,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000112747.jpg,000000112747.jpg,oven,yes,Is there a oven in the image?
+popev2_000212,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000340733.jpg,000000340733.jpg,pizza,no,Is there a pizza in the image?
+popev2_000213,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000340733.jpg,000000340733.jpg,pizza,yes,Is there a pizza in the image?
+popev2_000214,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000391031.jpg,000000391031.jpg,broccoli,no,Is there a broccoli in the image?
+popev2_000215,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000391031.jpg,000000391031.jpg,broccoli,yes,Is there a broccoli in the image?
+popev2_000216,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000378455.jpg,000000378455.jpg,suitcase,no,Is there a suitcase in the image?
+popev2_000217,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000378455.jpg,000000378455.jpg,suitcase,yes,Is there a suitcase in the image?
+popev2_000218,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000270154.jpg,000000270154.jpg,snowboard,no,Is there a snowboard in the image?
+popev2_000219,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000270154.jpg,000000270154.jpg,snowboard,yes,Is there a snowboard in the image?
+popev2_000220,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000278467.jpg,000000278467.jpg,teddy bear,no,Is there a teddy bear in the image?
+popev2_000221,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000278467.jpg,000000278467.jpg,teddy bear,yes,Is there a teddy bear in the image?
+popev2_000222,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000207995.jpg,000000207995.jpg,sandwich,no,Is there a sandwich in the image?
+popev2_000223,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000207995.jpg,000000207995.jpg,sandwich,yes,Is there a sandwich in the image?
+popev2_000224,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000474004.jpg,000000474004.jpg,chair,no,Is there a chair in the image?
+popev2_000225,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000474004.jpg,000000474004.jpg,chair,yes,Is there a chair in the image?
+popev2_000226,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000564361.jpg,000000564361.jpg,clock,no,Is there a clock in the image?
+popev2_000227,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000564361.jpg,000000564361.jpg,clock,yes,Is there a clock in the image?
+popev2_000228,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000130228.jpg,000000130228.jpg,bus,no,Is there a bus in the image?
+popev2_000229,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000130228.jpg,000000130228.jpg,bus,yes,Is there a bus in the image?
+popev2_000230,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000465407.jpg,000000465407.jpg,bird,no,Is there a bird in the image?
+popev2_000231,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000465407.jpg,000000465407.jpg,bird,yes,Is there a bird in the image?
+popev2_000232,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000487225.jpg,000000487225.jpg,toaster,no,Is there a toaster in the image?
+popev2_000233,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000487225.jpg,000000487225.jpg,toaster,yes,Is there a toaster in the image?
+popev2_000234,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000322177.jpg,000000322177.jpg,snowboard,no,Is there a snowboard in the image?
+popev2_000235,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000322177.jpg,000000322177.jpg,snowboard,yes,Is there a snowboard in the image?
+popev2_000236,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000256611.jpg,000000256611.jpg,keyboard,no,Is there a keyboard in the image?
+popev2_000237,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000256611.jpg,000000256611.jpg,keyboard,yes,Is there a keyboard in the image?
+popev2_000238,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000418035.jpg,000000418035.jpg,snowboard,no,Is there a snowboard in the image?
+popev2_000239,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000418035.jpg,000000418035.jpg,snowboard,yes,Is there a snowboard in the image?
+popev2_000240,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000393428.jpg,000000393428.jpg,chair,no,Is there a chair in the image?
+popev2_000241,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000393428.jpg,000000393428.jpg,chair,yes,Is there a chair in the image?
+popev2_000242,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000432212.jpg,000000432212.jpg,laptop,no,Is there a laptop in the image?
+popev2_000243,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000432212.jpg,000000432212.jpg,laptop,yes,Is there a laptop in the image?
+popev2_000244,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000403335.jpg,000000403335.jpg,clock,no,Is there a clock in the image?
+popev2_000245,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000403335.jpg,000000403335.jpg,clock,yes,Is there a clock in the image?
+popev2_000246,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000518433.jpg,000000518433.jpg,train,no,Is there a train in the image?
+popev2_000247,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000518433.jpg,000000518433.jpg,train,yes,Is there a train in the image?
+popev2_000248,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000064736.jpg,000000064736.jpg,donut,no,Is there a donut in the image?
+popev2_000249,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000064736.jpg,000000064736.jpg,donut,yes,Is there a donut in the image?
+popev2_000250,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000125955.jpg,000000125955.jpg,toilet,no,Is there a toilet in the image?
+popev2_000251,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000125955.jpg,000000125955.jpg,toilet,yes,Is there a toilet in the image?
+popev2_000252,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000102377.jpg,000000102377.jpg,bus,no,Is there a bus in the image?
+popev2_000253,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000102377.jpg,000000102377.jpg,bus,yes,Is there a bus in the image?
+popev2_000254,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000373076.jpg,000000373076.jpg,cake,no,Is there a cake in the image?
+popev2_000255,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000373076.jpg,000000373076.jpg,cake,yes,Is there a cake in the image?
+popev2_000256,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000385320.jpg,000000385320.jpg,toothbrush,no,Is there a toothbrush in the image?
+popev2_000257,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000385320.jpg,000000385320.jpg,toothbrush,yes,Is there a toothbrush in the image?
+popev2_000258,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000526087.jpg,000000526087.jpg,bed,no,Is there a bed in the image?
+popev2_000259,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000526087.jpg,000000526087.jpg,bed,yes,Is there a bed in the image?
+popev2_000260,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000307989.jpg,000000307989.jpg,cat,no,Is there a cat in the image?
+popev2_000261,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000307989.jpg,000000307989.jpg,cat,yes,Is there a cat in the image?
+popev2_000262,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000243792.jpg,000000243792.jpg,umbrella,no,Is there a umbrella in the image?
+popev2_000263,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000243792.jpg,000000243792.jpg,umbrella,yes,Is there a umbrella in the image?
+popev2_000264,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000162488.jpg,000000162488.jpg,chair,no,Is there a chair in the image?
+popev2_000265,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000162488.jpg,000000162488.jpg,chair,yes,Is there a chair in the image?
+popev2_000266,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000512116.jpg,000000512116.jpg,potted plant,no,Is there a potted plant in the image?
+popev2_000267,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000512116.jpg,000000512116.jpg,potted plant,yes,Is there a potted plant in the image?
+popev2_000268,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000127129.jpg,000000127129.jpg,knife,no,Is there a knife in the image?
+popev2_000269,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000127129.jpg,000000127129.jpg,knife,yes,Is there a knife in the image?
+popev2_000270,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000145351.jpg,000000145351.jpg,bowl,no,Is there a bowl in the image?
+popev2_000271,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000145351.jpg,000000145351.jpg,bowl,yes,Is there a bowl in the image?
+popev2_000272,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000172937.jpg,000000172937.jpg,backpack,no,Is there a backpack in the image?
+popev2_000273,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000172937.jpg,000000172937.jpg,backpack,yes,Is there a backpack in the image?
+popev2_000274,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000210642.jpg,000000210642.jpg,refrigerator,no,Is there a refrigerator in the image?
+popev2_000275,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000210642.jpg,000000210642.jpg,refrigerator,yes,Is there a refrigerator in the image?
+popev2_000276,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000268397.jpg,000000268397.jpg,remote,no,Is there a remote in the image?
+popev2_000277,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000268397.jpg,000000268397.jpg,remote,yes,Is there a remote in the image?
+popev2_000278,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000044741.jpg,000000044741.jpg,orange,no,Is there a orange in the image?
+popev2_000279,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000044741.jpg,000000044741.jpg,orange,yes,Is there a orange in the image?
+popev2_000280,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000381792.jpg,000000381792.jpg,sink,no,Is there a sink in the image?
+popev2_000281,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000381792.jpg,000000381792.jpg,sink,yes,Is there a sink in the image?
+popev2_000282,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000160628.jpg,000000160628.jpg,surfboard,no,Is there a surfboard in the image?
+popev2_000283,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000160628.jpg,000000160628.jpg,surfboard,yes,Is there a surfboard in the image?
+popev2_000284,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000373132.jpg,000000373132.jpg,dog,no,Is there a dog in the image?
+popev2_000285,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000373132.jpg,000000373132.jpg,dog,yes,Is there a dog in the image?
+popev2_000286,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000148128.jpg,000000148128.jpg,frisbee,no,Is there a frisbee in the image?
+popev2_000287,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000148128.jpg,000000148128.jpg,frisbee,yes,Is there a frisbee in the image?
+popev2_000288,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000575916.jpg,000000575916.jpg,banana,no,Is there a banana in the image?
+popev2_000289,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000575916.jpg,000000575916.jpg,banana,yes,Is there a banana in the image?
+popev2_000290,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000035707.jpg,000000035707.jpg,bottle,no,Is there a bottle in the image?
+popev2_000291,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000035707.jpg,000000035707.jpg,bottle,yes,Is there a bottle in the image?
+popev2_000292,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000157242.jpg,000000157242.jpg,hot dog,no,Is there a hot dog in the image?
+popev2_000293,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000157242.jpg,000000157242.jpg,hot dog,yes,Is there a hot dog in the image?
+popev2_000294,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000346121.jpg,000000346121.jpg,microwave,no,Is there a microwave in the image?
+popev2_000295,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000346121.jpg,000000346121.jpg,microwave,yes,Is there a microwave in the image?
+popev2_000296,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000561468.jpg,000000561468.jpg,bear,no,Is there a bear in the image?
+popev2_000297,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000561468.jpg,000000561468.jpg,bear,yes,Is there a bear in the image?
+popev2_000298,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000124654.jpg,000000124654.jpg,potted plant,no,Is there a potted plant in the image?
+popev2_000299,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000124654.jpg,000000124654.jpg,potted plant,yes,Is there a potted plant in the image?
+popev2_000300,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000321209.jpg,000000321209.jpg,motorcycle,no,Is there a motorcycle in the image?
+popev2_000301,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000321209.jpg,000000321209.jpg,motorcycle,yes,Is there a motorcycle in the image?
+popev2_000302,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000137271.jpg,000000137271.jpg,kite,no,Is there a kite in the image?
+popev2_000303,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000137271.jpg,000000137271.jpg,kite,yes,Is there a kite in the image?
+popev2_000304,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000533069.jpg,000000533069.jpg,train,no,Is there a train in the image?
+popev2_000305,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000533069.jpg,000000533069.jpg,train,yes,Is there a train in the image?
+popev2_000306,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000421689.jpg,000000421689.jpg,dog,no,Is there a dog in the image?
+popev2_000307,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000421689.jpg,000000421689.jpg,dog,yes,Is there a dog in the image?
+popev2_000308,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000173684.jpg,000000173684.jpg,banana,no,Is there a banana in the image?
+popev2_000309,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000173684.jpg,000000173684.jpg,banana,yes,Is there a banana in the image?
+popev2_000310,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000401532.jpg,000000401532.jpg,banana,no,Is there a banana in the image?
+popev2_000311,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000401532.jpg,000000401532.jpg,banana,yes,Is there a banana in the image?
+popev2_000312,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000111996.jpg,000000111996.jpg,mouse,no,Is there a mouse in the image?
+popev2_000313,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000111996.jpg,000000111996.jpg,mouse,yes,Is there a mouse in the image?
+popev2_000314,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000572737.jpg,000000572737.jpg,car,no,Is there a car in the image?
+popev2_000315,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000572737.jpg,000000572737.jpg,car,yes,Is there a car in the image?
+popev2_000316,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000458984.jpg,000000458984.jpg,wine glass,no,Is there a wine glass in the image?
+popev2_000317,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000458984.jpg,000000458984.jpg,wine glass,yes,Is there a wine glass in the image?
+popev2_000318,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000182897.jpg,000000182897.jpg,oven,no,Is there a oven in the image?
+popev2_000319,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000182897.jpg,000000182897.jpg,oven,yes,Is there a oven in the image?
+popev2_000320,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000083987.jpg,000000083987.jpg,sink,no,Is there a sink in the image?
+popev2_000321,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000083987.jpg,000000083987.jpg,sink,yes,Is there a sink in the image?
+popev2_000322,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000215863.jpg,000000215863.jpg,bottle,no,Is there a bottle in the image?
+popev2_000323,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000215863.jpg,000000215863.jpg,bottle,yes,Is there a bottle in the image?
+popev2_000324,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000388805.jpg,000000388805.jpg,scissors,no,Is there a scissors in the image?
+popev2_000325,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000388805.jpg,000000388805.jpg,scissors,yes,Is there a scissors in the image?
+popev2_000326,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000238557.jpg,000000238557.jpg,handbag,no,Is there a handbag in the image?
+popev2_000327,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000238557.jpg,000000238557.jpg,handbag,yes,Is there a handbag in the image?
+popev2_000328,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000024815.jpg,000000024815.jpg,cell phone,no,Is there a cell phone in the image?
+popev2_000329,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000024815.jpg,000000024815.jpg,cell phone,yes,Is there a cell phone in the image?
+popev2_000330,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000420450.jpg,000000420450.jpg,book,no,Is there a book in the image?
+popev2_000331,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000420450.jpg,000000420450.jpg,book,yes,Is there a book in the image?
+popev2_000332,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000261750.jpg,000000261750.jpg,baseball bat,no,Is there a baseball bat in the image?
+popev2_000333,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000261750.jpg,000000261750.jpg,baseball bat,yes,Is there a baseball bat in the image?
+popev2_000334,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000049738.jpg,000000049738.jpg,cell phone,no,Is there a cell phone in the image?
+popev2_000335,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000049738.jpg,000000049738.jpg,cell phone,yes,Is there a cell phone in the image?
+popev2_000336,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000281774.jpg,000000281774.jpg,clock,no,Is there a clock in the image?
+popev2_000337,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000281774.jpg,000000281774.jpg,clock,yes,Is there a clock in the image?
+popev2_000338,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000178020.jpg,000000178020.jpg,surfboard,no,Is there a surfboard in the image?
+popev2_000339,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000178020.jpg,000000178020.jpg,surfboard,yes,Is there a surfboard in the image?
+popev2_000340,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000025860.jpg,000000025860.jpg,oven,no,Is there a oven in the image?
+popev2_000341,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000025860.jpg,000000025860.jpg,oven,yes,Is there a oven in the image?
+popev2_000342,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000177166.jpg,000000177166.jpg,clock,no,Is there a clock in the image?
+popev2_000343,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000177166.jpg,000000177166.jpg,clock,yes,Is there a clock in the image?
+popev2_000344,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000554364.jpg,000000554364.jpg,dining table,no,Is there a dining table in the image?
+popev2_000345,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000554364.jpg,000000554364.jpg,dining table,yes,Is there a dining table in the image?
+popev2_000346,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000524924.jpg,000000524924.jpg,bowl,no,Is there a bowl in the image?
+popev2_000347,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000524924.jpg,000000524924.jpg,bowl,yes,Is there a bowl in the image?
+popev2_000348,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000209610.jpg,000000209610.jpg,train,no,Is there a train in the image?
+popev2_000349,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000209610.jpg,000000209610.jpg,train,yes,Is there a train in the image?
+popev2_000350,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000173196.jpg,000000173196.jpg,sheep,no,Is there a sheep in the image?
+popev2_000351,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000173196.jpg,000000173196.jpg,sheep,yes,Is there a sheep in the image?
+popev2_000352,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000009469.jpg,000000009469.jpg,dog,no,Is there a dog in the image?
+popev2_000353,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000009469.jpg,000000009469.jpg,dog,yes,Is there a dog in the image?
+popev2_000354,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000263346.jpg,000000263346.jpg,airplane,no,Is there a airplane in the image?
+popev2_000355,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000263346.jpg,000000263346.jpg,airplane,yes,Is there a airplane in the image?
+popev2_000356,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000209643.jpg,000000209643.jpg,car,no,Is there a car in the image?
+popev2_000357,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000209643.jpg,000000209643.jpg,car,yes,Is there a car in the image?
+popev2_000358,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000317891.jpg,000000317891.jpg,bed,no,Is there a bed in the image?
+popev2_000359,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000317891.jpg,000000317891.jpg,bed,yes,Is there a bed in the image?
+popev2_000360,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000491577.jpg,000000491577.jpg,book,no,Is there a book in the image?
+popev2_000361,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000491577.jpg,000000491577.jpg,book,yes,Is there a book in the image?
+popev2_000362,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000401594.jpg,000000401594.jpg,fire hydrant,no,Is there a fire hydrant in the image?
+popev2_000363,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000401594.jpg,000000401594.jpg,fire hydrant,yes,Is there a fire hydrant in the image?
+popev2_000364,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000436400.jpg,000000436400.jpg,vase,no,Is there a vase in the image?
+popev2_000365,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000436400.jpg,000000436400.jpg,vase,yes,Is there a vase in the image?
+popev2_000366,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000432752.jpg,000000432752.jpg,dog,no,Is there a dog in the image?
+popev2_000367,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000432752.jpg,000000432752.jpg,dog,yes,Is there a dog in the image?
+popev2_000368,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000228330.jpg,000000228330.jpg,cell phone,no,Is there a cell phone in the image?
+popev2_000369,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000228330.jpg,000000228330.jpg,cell phone,yes,Is there a cell phone in the image?
+popev2_000370,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000194425.jpg,000000194425.jpg,scissors,no,Is there a scissors in the image?
+popev2_000371,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000194425.jpg,000000194425.jpg,scissors,yes,Is there a scissors in the image?
+popev2_000372,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000492723.jpg,000000492723.jpg,sports ball,no,Is there a sports ball in the image?
+popev2_000373,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000492723.jpg,000000492723.jpg,sports ball,yes,Is there a sports ball in the image?
+popev2_000374,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000234088.jpg,000000234088.jpg,scissors,no,Is there a scissors in the image?
+popev2_000375,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000234088.jpg,000000234088.jpg,scissors,yes,Is there a scissors in the image?
+popev2_000376,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000008602.jpg,000000008602.jpg,couch,no,Is there a couch in the image?
+popev2_000377,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000008602.jpg,000000008602.jpg,couch,yes,Is there a couch in the image?
+popev2_000378,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000221427.jpg,000000221427.jpg,refrigerator,no,Is there a refrigerator in the image?
+popev2_000379,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000221427.jpg,000000221427.jpg,refrigerator,yes,Is there a refrigerator in the image?
+popev2_000380,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000402297.jpg,000000402297.jpg,suitcase,no,Is there a suitcase in the image?
+popev2_000381,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000402297.jpg,000000402297.jpg,suitcase,yes,Is there a suitcase in the image?
+popev2_000382,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000481120.jpg,000000481120.jpg,scissors,no,Is there a scissors in the image?
+popev2_000383,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000481120.jpg,000000481120.jpg,scissors,yes,Is there a scissors in the image?
+popev2_000384,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000525824.jpg,000000525824.jpg,umbrella,no,Is there a umbrella in the image?
+popev2_000385,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000525824.jpg,000000525824.jpg,umbrella,yes,Is there a umbrella in the image?
+popev2_000386,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000518604.jpg,000000518604.jpg,bird,no,Is there a bird in the image?
+popev2_000387,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000518604.jpg,000000518604.jpg,bird,yes,Is there a bird in the image?
+popev2_000388,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000506379.jpg,000000506379.jpg,parking meter,no,Is there a parking meter in the image?
+popev2_000389,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000506379.jpg,000000506379.jpg,parking meter,yes,Is there a parking meter in the image?
+popev2_000390,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000338057.jpg,000000338057.jpg,microwave,no,Is there a microwave in the image?
+popev2_000391,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000338057.jpg,000000338057.jpg,microwave,yes,Is there a microwave in the image?
+popev2_000392,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000083323.jpg,000000083323.jpg,kite,no,Is there a kite in the image?
+popev2_000393,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000083323.jpg,000000083323.jpg,kite,yes,Is there a kite in the image?
+popev2_000394,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000110869.jpg,000000110869.jpg,stop sign,no,Is there a stop sign in the image?
+popev2_000395,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000110869.jpg,000000110869.jpg,stop sign,yes,Is there a stop sign in the image?
+popev2_000396,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000289814.jpg,000000289814.jpg,umbrella,no,Is there a umbrella in the image?
+popev2_000397,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000289814.jpg,000000289814.jpg,umbrella,yes,Is there a umbrella in the image?
+popev2_000398,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000471955.jpg,000000471955.jpg,remote,no,Is there a remote in the image?
+popev2_000399,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000471955.jpg,000000471955.jpg,remote,yes,Is there a remote in the image?
+popev2_000400,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000225060.jpg,000000225060.jpg,book,no,Is there a book in the image?
+popev2_000401,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000225060.jpg,000000225060.jpg,book,yes,Is there a book in the image?
+popev2_000402,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000312286.jpg,000000312286.jpg,truck,no,Is there a truck in the image?
+popev2_000403,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000312286.jpg,000000312286.jpg,truck,yes,Is there a truck in the image?
+popev2_000404,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000295015.jpg,000000295015.jpg,car,no,Is there a car in the image?
+popev2_000405,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000295015.jpg,000000295015.jpg,car,yes,Is there a car in the image?
+popev2_000406,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000338007.jpg,000000338007.jpg,remote,no,Is there a remote in the image?
+popev2_000407,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000338007.jpg,000000338007.jpg,remote,yes,Is there a remote in the image?
+popev2_000408,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000365648.jpg,000000365648.jpg,fire hydrant,no,Is there a fire hydrant in the image?
+popev2_000409,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000365648.jpg,000000365648.jpg,fire hydrant,yes,Is there a fire hydrant in the image?
+popev2_000410,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000102029.jpg,000000102029.jpg,dining table,no,Is there a dining table in the image?
+popev2_000411,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000102029.jpg,000000102029.jpg,dining table,yes,Is there a dining table in the image?
+popev2_000412,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000419747.jpg,000000419747.jpg,bus,no,Is there a bus in the image?
+popev2_000413,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000419747.jpg,000000419747.jpg,bus,yes,Is there a bus in the image?
+popev2_000414,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000036488.jpg,000000036488.jpg,remote,no,Is there a remote in the image?
+popev2_000415,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000036488.jpg,000000036488.jpg,remote,yes,Is there a remote in the image?
+popev2_000416,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000226555.jpg,000000226555.jpg,toilet,no,Is there a toilet in the image?
+popev2_000417,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000226555.jpg,000000226555.jpg,toilet,yes,Is there a toilet in the image?
+popev2_000418,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000146627.jpg,000000146627.jpg,sports ball,no,Is there a sports ball in the image?
+popev2_000419,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000146627.jpg,000000146627.jpg,sports ball,yes,Is there a sports ball in the image?
+popev2_000420,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000345863.jpg,000000345863.jpg,spoon,no,Is there a spoon in the image?
+popev2_000421,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000345863.jpg,000000345863.jpg,spoon,yes,Is there a spoon in the image?
+popev2_000422,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000291004.jpg,000000291004.jpg,mouse,no,Is there a mouse in the image?
+popev2_000423,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000291004.jpg,000000291004.jpg,mouse,yes,Is there a mouse in the image?
+popev2_000424,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000494785.jpg,000000494785.jpg,refrigerator,no,Is there a refrigerator in the image?
+popev2_000425,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000494785.jpg,000000494785.jpg,refrigerator,yes,Is there a refrigerator in the image?
+popev2_000426,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000169794.jpg,000000169794.jpg,apple,no,Is there a apple in the image?
+popev2_000427,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000169794.jpg,000000169794.jpg,apple,yes,Is there a apple in the image?
+popev2_000428,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000499365.jpg,000000499365.jpg,keyboard,no,Is there a keyboard in the image?
+popev2_000429,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000499365.jpg,000000499365.jpg,keyboard,yes,Is there a keyboard in the image?
+popev2_000430,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000185681.jpg,000000185681.jpg,person,no,Is there a person in the image?
+popev2_000431,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000185681.jpg,000000185681.jpg,person,yes,Is there a person in the image?
+popev2_000432,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000574837.jpg,000000574837.jpg,cake,no,Is there a cake in the image?
+popev2_000433,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000574837.jpg,000000574837.jpg,cake,yes,Is there a cake in the image?
+popev2_000434,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000438478.jpg,000000438478.jpg,cup,no,Is there a cup in the image?
+popev2_000435,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000438478.jpg,000000438478.jpg,cup,yes,Is there a cup in the image?
+popev2_000436,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000254604.jpg,000000254604.jpg,laptop,no,Is there a laptop in the image?
+popev2_000437,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000254604.jpg,000000254604.jpg,laptop,yes,Is there a laptop in the image?
+popev2_000438,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000108051.jpg,000000108051.jpg,cup,no,Is there a cup in the image?
+popev2_000439,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000108051.jpg,000000108051.jpg,cup,yes,Is there a cup in the image?
+popev2_000440,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000352208.jpg,000000352208.jpg,vase,no,Is there a vase in the image?
+popev2_000441,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000352208.jpg,000000352208.jpg,vase,yes,Is there a vase in the image?
+popev2_000442,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000292428.jpg,000000292428.jpg,skateboard,no,Is there a skateboard in the image?
+popev2_000443,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000292428.jpg,000000292428.jpg,skateboard,yes,Is there a skateboard in the image?
+popev2_000444,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000404475.jpg,000000404475.jpg,suitcase,no,Is there a suitcase in the image?
+popev2_000445,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000404475.jpg,000000404475.jpg,suitcase,yes,Is there a suitcase in the image?
+popev2_000446,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000380447.jpg,000000380447.jpg,person,no,Is there a person in the image?
+popev2_000447,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000380447.jpg,000000380447.jpg,person,yes,Is there a person in the image?
+popev2_000448,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000250424.jpg,000000250424.jpg,cake,no,Is there a cake in the image?
+popev2_000449,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000250424.jpg,000000250424.jpg,cake,yes,Is there a cake in the image?
+popev2_000450,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000190156.jpg,000000190156.jpg,cup,no,Is there a cup in the image?
+popev2_000451,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000190156.jpg,000000190156.jpg,cup,yes,Is there a cup in the image?
+popev2_000452,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000032715.jpg,000000032715.jpg,kite,no,Is there a kite in the image?
+popev2_000453,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000032715.jpg,000000032715.jpg,kite,yes,Is there a kite in the image?
+popev2_000454,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000448259.jpg,000000448259.jpg,truck,no,Is there a truck in the image?
+popev2_000455,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000448259.jpg,000000448259.jpg,truck,yes,Is there a truck in the image?
+popev2_000456,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000490749.jpg,000000490749.jpg,zebra,no,Is there a zebra in the image?
+popev2_000457,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000490749.jpg,000000490749.jpg,zebra,yes,Is there a zebra in the image?
+popev2_000458,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000502058.jpg,000000502058.jpg,sheep,no,Is there a sheep in the image?
+popev2_000459,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000502058.jpg,000000502058.jpg,sheep,yes,Is there a sheep in the image?
+popev2_000460,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000095520.jpg,000000095520.jpg,parking meter,no,Is there a parking meter in the image?
+popev2_000461,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000095520.jpg,000000095520.jpg,parking meter,yes,Is there a parking meter in the image?
+popev2_000462,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000248133.jpg,000000248133.jpg,hair drier,no,Is there a hair drier in the image?
+popev2_000463,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000248133.jpg,000000248133.jpg,hair drier,yes,Is there a hair drier in the image?
+popev2_000464,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000458309.jpg,000000458309.jpg,surfboard,no,Is there a surfboard in the image?
+popev2_000465,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000458309.jpg,000000458309.jpg,surfboard,yes,Is there a surfboard in the image?
+popev2_000466,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000534914.jpg,000000534914.jpg,refrigerator,no,Is there a refrigerator in the image?
+popev2_000467,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000534914.jpg,000000534914.jpg,refrigerator,yes,Is there a refrigerator in the image?
+popev2_000468,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000358841.jpg,000000358841.jpg,sandwich,no,Is there a sandwich in the image?
+popev2_000469,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000358841.jpg,000000358841.jpg,sandwich,yes,Is there a sandwich in the image?
+popev2_000470,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000475999.jpg,000000475999.jpg,dining table,no,Is there a dining table in the image?
+popev2_000471,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000475999.jpg,000000475999.jpg,dining table,yes,Is there a dining table in the image?
+popev2_000472,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000575121.jpg,000000575121.jpg,giraffe,no,Is there a giraffe in the image?
+popev2_000473,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000575121.jpg,000000575121.jpg,giraffe,yes,Is there a giraffe in the image?
+popev2_000474,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000485799.jpg,000000485799.jpg,handbag,no,Is there a handbag in the image?
+popev2_000475,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000485799.jpg,000000485799.jpg,handbag,yes,Is there a handbag in the image?
+popev2_000476,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000305370.jpg,000000305370.jpg,tv,no,Is there a tv in the image?
+popev2_000477,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000305370.jpg,000000305370.jpg,tv,yes,Is there a tv in the image?
+popev2_000478,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000554037.jpg,000000554037.jpg,toaster,no,Is there a toaster in the image?
+popev2_000479,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000554037.jpg,000000554037.jpg,toaster,yes,Is there a toaster in the image?
+popev2_000480,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000119876.jpg,000000119876.jpg,handbag,no,Is there a handbag in the image?
+popev2_000481,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000119876.jpg,000000119876.jpg,handbag,yes,Is there a handbag in the image?
+popev2_000482,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000402425.jpg,000000402425.jpg,truck,no,Is there a truck in the image?
+popev2_000483,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000402425.jpg,000000402425.jpg,truck,yes,Is there a truck in the image?
+popev2_000484,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000417961.jpg,000000417961.jpg,snowboard,no,Is there a snowboard in the image?
+popev2_000485,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000417961.jpg,000000417961.jpg,snowboard,yes,Is there a snowboard in the image?
+popev2_000486,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000038438.jpg,000000038438.jpg,handbag,no,Is there a handbag in the image?
+popev2_000487,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000038438.jpg,000000038438.jpg,handbag,yes,Is there a handbag in the image?
+popev2_000488,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000391284.jpg,000000391284.jpg,person,no,Is there a person in the image?
+popev2_000489,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000391284.jpg,000000391284.jpg,person,yes,Is there a person in the image?
+popev2_000490,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000128072.jpg,000000128072.jpg,cake,no,Is there a cake in the image?
+popev2_000491,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000128072.jpg,000000128072.jpg,cake,yes,Is there a cake in the image?
+popev2_000492,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000281376.jpg,000000281376.jpg,tv,no,Is there a tv in the image?
+popev2_000493,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000281376.jpg,000000281376.jpg,tv,yes,Is there a tv in the image?
+popev2_000494,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000058403.jpg,000000058403.jpg,bicycle,no,Is there a bicycle in the image?
+popev2_000495,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000058403.jpg,000000058403.jpg,bicycle,yes,Is there a bicycle in the image?
+popev2_000496,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000242167.jpg,000000242167.jpg,pizza,no,Is there a pizza in the image?
+popev2_000497,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000242167.jpg,000000242167.jpg,pizza,yes,Is there a pizza in the image?
+popev2_000498,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000019185.jpg,000000019185.jpg,parking meter,no,Is there a parking meter in the image?
+popev2_000499,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000019185.jpg,000000019185.jpg,parking meter,yes,Is there a parking meter in the image?
+popev2_000500,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000388042.jpg,000000388042.jpg,microwave,no,Is there a microwave in the image?
+popev2_000501,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000388042.jpg,000000388042.jpg,microwave,yes,Is there a microwave in the image?
+popev2_000502,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000527649.jpg,000000527649.jpg,book,no,Is there a book in the image?
+popev2_000503,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000527649.jpg,000000527649.jpg,book,yes,Is there a book in the image?
+popev2_000504,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000108739.jpg,000000108739.jpg,toothbrush,no,Is there a toothbrush in the image?
+popev2_000505,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000108739.jpg,000000108739.jpg,toothbrush,yes,Is there a toothbrush in the image?
+popev2_000506,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000289941.jpg,000000289941.jpg,remote,no,Is there a remote in the image?
+popev2_000507,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000289941.jpg,000000289941.jpg,remote,yes,Is there a remote in the image?
+popev2_000508,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000429332.jpg,000000429332.jpg,mouse,no,Is there a mouse in the image?
+popev2_000509,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000429332.jpg,000000429332.jpg,mouse,yes,Is there a mouse in the image?
+popev2_000510,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000091387.jpg,000000091387.jpg,baseball bat,no,Is there a baseball bat in the image?
+popev2_000511,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000091387.jpg,000000091387.jpg,baseball bat,yes,Is there a baseball bat in the image?
+popev2_000512,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000263516.jpg,000000263516.jpg,bottle,no,Is there a bottle in the image?
+popev2_000513,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000263516.jpg,000000263516.jpg,bottle,yes,Is there a bottle in the image?
+popev2_000514,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000282737.jpg,000000282737.jpg,wine glass,no,Is there a wine glass in the image?
+popev2_000515,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000282737.jpg,000000282737.jpg,wine glass,yes,Is there a wine glass in the image?
+popev2_000516,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000466095.jpg,000000466095.jpg,giraffe,no,Is there a giraffe in the image?
+popev2_000517,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000466095.jpg,000000466095.jpg,giraffe,yes,Is there a giraffe in the image?
+popev2_000518,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000060849.jpg,000000060849.jpg,airplane,no,Is there a airplane in the image?
+popev2_000519,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000060849.jpg,000000060849.jpg,airplane,yes,Is there a airplane in the image?
+popev2_000520,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000176091.jpg,000000176091.jpg,airplane,no,Is there a airplane in the image?
+popev2_000521,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000176091.jpg,000000176091.jpg,airplane,yes,Is there a airplane in the image?
+popev2_000522,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000289309.jpg,000000289309.jpg,apple,no,Is there a apple in the image?
+popev2_000523,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000289309.jpg,000000289309.jpg,apple,yes,Is there a apple in the image?
+popev2_000524,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000124394.jpg,000000124394.jpg,skateboard,no,Is there a skateboard in the image?
+popev2_000525,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000124394.jpg,000000124394.jpg,skateboard,yes,Is there a skateboard in the image?
+popev2_000526,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000011742.jpg,000000011742.jpg,cake,no,Is there a cake in the image?
+popev2_000527,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000011742.jpg,000000011742.jpg,cake,yes,Is there a cake in the image?
+popev2_000528,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000492657.jpg,000000492657.jpg,skis,no,Is there a skis in the image?
+popev2_000529,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000492657.jpg,000000492657.jpg,skis,yes,Is there a skis in the image?
+popev2_000530,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000043872.jpg,000000043872.jpg,backpack,no,Is there a backpack in the image?
+popev2_000531,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000043872.jpg,000000043872.jpg,backpack,yes,Is there a backpack in the image?
+popev2_000532,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000414609.jpg,000000414609.jpg,skateboard,no,Is there a skateboard in the image?
+popev2_000533,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000414609.jpg,000000414609.jpg,skateboard,yes,Is there a skateboard in the image?
+popev2_000534,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000267649.jpg,000000267649.jpg,giraffe,no,Is there a giraffe in the image?
+popev2_000535,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000267649.jpg,000000267649.jpg,giraffe,yes,Is there a giraffe in the image?
+popev2_000536,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000494618.jpg,000000494618.jpg,bottle,no,Is there a bottle in the image?
+popev2_000537,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000494618.jpg,000000494618.jpg,bottle,yes,Is there a bottle in the image?
+popev2_000538,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000495570.jpg,000000495570.jpg,motorcycle,no,Is there a motorcycle in the image?
+popev2_000539,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000495570.jpg,000000495570.jpg,motorcycle,yes,Is there a motorcycle in the image?
+popev2_000540,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000390366.jpg,000000390366.jpg,fire hydrant,no,Is there a fire hydrant in the image?
+popev2_000541,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000390366.jpg,000000390366.jpg,fire hydrant,yes,Is there a fire hydrant in the image?
+popev2_000542,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000556871.jpg,000000556871.jpg,pizza,no,Is there a pizza in the image?
+popev2_000543,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000556871.jpg,000000556871.jpg,pizza,yes,Is there a pizza in the image?
+popev2_000544,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000270290.jpg,000000270290.jpg,knife,no,Is there a knife in the image?
+popev2_000545,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000270290.jpg,000000270290.jpg,knife,yes,Is there a knife in the image?
+popev2_000546,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000369144.jpg,000000369144.jpg,stop sign,no,Is there a stop sign in the image?
+popev2_000547,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000369144.jpg,000000369144.jpg,stop sign,yes,Is there a stop sign in the image?
+popev2_000548,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000314614.jpg,000000314614.jpg,mouse,no,Is there a mouse in the image?
+popev2_000549,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000314614.jpg,000000314614.jpg,mouse,yes,Is there a mouse in the image?
+popev2_000550,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000328740.jpg,000000328740.jpg,cell phone,no,Is there a cell phone in the image?
+popev2_000551,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000328740.jpg,000000328740.jpg,cell phone,yes,Is there a cell phone in the image?
+popev2_000552,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000464875.jpg,000000464875.jpg,traffic light,no,Is there a traffic light in the image?
+popev2_000553,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000464875.jpg,000000464875.jpg,traffic light,yes,Is there a traffic light in the image?
+popev2_000554,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000091301.jpg,000000091301.jpg,bicycle,no,Is there a bicycle in the image?
+popev2_000555,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000091301.jpg,000000091301.jpg,bicycle,yes,Is there a bicycle in the image?
+popev2_000556,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000435620.jpg,000000435620.jpg,donut,no,Is there a donut in the image?
+popev2_000557,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000435620.jpg,000000435620.jpg,donut,yes,Is there a donut in the image?
+popev2_000558,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000539238.jpg,000000539238.jpg,dog,no,Is there a dog in the image?
+popev2_000559,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000539238.jpg,000000539238.jpg,dog,yes,Is there a dog in the image?
+popev2_000560,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000049199.jpg,000000049199.jpg,suitcase,no,Is there a suitcase in the image?
+popev2_000561,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000049199.jpg,000000049199.jpg,suitcase,yes,Is there a suitcase in the image?
+popev2_000562,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000261879.jpg,000000261879.jpg,backpack,no,Is there a backpack in the image?
+popev2_000563,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000261879.jpg,000000261879.jpg,backpack,yes,Is there a backpack in the image?
+popev2_000564,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000553353.jpg,000000553353.jpg,tie,no,Is there a tie in the image?
+popev2_000565,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000553353.jpg,000000553353.jpg,tie,yes,Is there a tie in the image?
+popev2_000566,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000182867.jpg,000000182867.jpg,tv,no,Is there a tv in the image?
+popev2_000567,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000182867.jpg,000000182867.jpg,tv,yes,Is there a tv in the image?
+popev2_000568,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000237425.jpg,000000237425.jpg,frisbee,no,Is there a frisbee in the image?
+popev2_000569,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000237425.jpg,000000237425.jpg,frisbee,yes,Is there a frisbee in the image?
+popev2_000570,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000246915.jpg,000000246915.jpg,giraffe,no,Is there a giraffe in the image?
+popev2_000571,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000246915.jpg,000000246915.jpg,giraffe,yes,Is there a giraffe in the image?
+popev2_000572,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000455874.jpg,000000455874.jpg,oven,no,Is there a oven in the image?
+popev2_000573,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000455874.jpg,000000455874.jpg,oven,yes,Is there a oven in the image?
+popev2_000574,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000567453.jpg,000000567453.jpg,couch,no,Is there a couch in the image?
+popev2_000575,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000567453.jpg,000000567453.jpg,couch,yes,Is there a couch in the image?
+popev2_000576,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000101106.jpg,000000101106.jpg,toilet,no,Is there a toilet in the image?
+popev2_000577,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000101106.jpg,000000101106.jpg,toilet,yes,Is there a toilet in the image?
+popev2_000578,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000277172.jpg,000000277172.jpg,truck,no,Is there a truck in the image?
+popev2_000579,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000277172.jpg,000000277172.jpg,truck,yes,Is there a truck in the image?
+popev2_000580,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000181084.jpg,000000181084.jpg,car,no,Is there a car in the image?
+popev2_000581,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000181084.jpg,000000181084.jpg,car,yes,Is there a car in the image?
+popev2_000582,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000238238.jpg,000000238238.jpg,knife,no,Is there a knife in the image?
+popev2_000583,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000238238.jpg,000000238238.jpg,knife,yes,Is there a knife in the image?
+popev2_000584,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000391347.jpg,000000391347.jpg,stop sign,no,Is there a stop sign in the image?
+popev2_000585,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000391347.jpg,000000391347.jpg,stop sign,yes,Is there a stop sign in the image?
+popev2_000586,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000447865.jpg,000000447865.jpg,potted plant,no,Is there a potted plant in the image?
+popev2_000587,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000447865.jpg,000000447865.jpg,potted plant,yes,Is there a potted plant in the image?
+popev2_000588,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000450518.jpg,000000450518.jpg,skateboard,no,Is there a skateboard in the image?
+popev2_000589,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000450518.jpg,000000450518.jpg,skateboard,yes,Is there a skateboard in the image?
+popev2_000590,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000283438.jpg,000000283438.jpg,tv,no,Is there a tv in the image?
+popev2_000591,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000283438.jpg,000000283438.jpg,tv,yes,Is there a tv in the image?
+popev2_000592,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000283408.jpg,000000283408.jpg,dining table,no,Is there a dining table in the image?
+popev2_000593,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000283408.jpg,000000283408.jpg,dining table,yes,Is there a dining table in the image?
+popev2_000594,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000082456.jpg,000000082456.jpg,elephant,no,Is there a elephant in the image?
+popev2_000595,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000082456.jpg,000000082456.jpg,elephant,yes,Is there a elephant in the image?
+popev2_000596,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000158964.jpg,000000158964.jpg,horse,no,Is there a horse in the image?
+popev2_000597,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000158964.jpg,000000158964.jpg,horse,yes,Is there a horse in the image?
+popev2_000598,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000177811.jpg,000000177811.jpg,toilet,no,Is there a toilet in the image?
+popev2_000599,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000177811.jpg,000000177811.jpg,toilet,yes,Is there a toilet in the image?
+popev2_000600,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000196545.jpg,000000196545.jpg,handbag,no,Is there a handbag in the image?
+popev2_000601,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000196545.jpg,000000196545.jpg,handbag,yes,Is there a handbag in the image?
+popev2_000602,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000060774.jpg,000000060774.jpg,person,no,Is there a person in the image?
+popev2_000603,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000060774.jpg,000000060774.jpg,person,yes,Is there a person in the image?
+popev2_000604,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000325228.jpg,000000325228.jpg,tennis racket,no,Is there a tennis racket in the image?
+popev2_000605,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000325228.jpg,000000325228.jpg,tennis racket,yes,Is there a tennis racket in the image?
+popev2_000606,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000134413.jpg,000000134413.jpg,broccoli,no,Is there a broccoli in the image?
+popev2_000607,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000134413.jpg,000000134413.jpg,broccoli,yes,Is there a broccoli in the image?
+popev2_000608,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000213554.jpg,000000213554.jpg,toothbrush,no,Is there a toothbrush in the image?
+popev2_000609,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000213554.jpg,000000213554.jpg,toothbrush,yes,Is there a toothbrush in the image?
+popev2_000610,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000177101.jpg,000000177101.jpg,airplane,no,Is there a airplane in the image?
+popev2_000611,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000177101.jpg,000000177101.jpg,airplane,yes,Is there a airplane in the image?
+popev2_000612,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000466390.jpg,000000466390.jpg,bicycle,no,Is there a bicycle in the image?
+popev2_000613,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000466390.jpg,000000466390.jpg,bicycle,yes,Is there a bicycle in the image?
+popev2_000614,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000490110.jpg,000000490110.jpg,broccoli,no,Is there a broccoli in the image?
+popev2_000615,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000490110.jpg,000000490110.jpg,broccoli,yes,Is there a broccoli in the image?
+popev2_000616,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000447548.jpg,000000447548.jpg,mouse,no,Is there a mouse in the image?
+popev2_000617,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000447548.jpg,000000447548.jpg,mouse,yes,Is there a mouse in the image?
+popev2_000618,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000484353.jpg,000000484353.jpg,fork,no,Is there a fork in the image?
+popev2_000619,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000484353.jpg,000000484353.jpg,fork,yes,Is there a fork in the image?
+popev2_000620,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000041700.jpg,000000041700.jpg,cow,no,Is there a cow in the image?
+popev2_000621,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000041700.jpg,000000041700.jpg,cow,yes,Is there a cow in the image?
+popev2_000622,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000271359.jpg,000000271359.jpg,cow,no,Is there a cow in the image?
+popev2_000623,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000271359.jpg,000000271359.jpg,cow,yes,Is there a cow in the image?
+popev2_000624,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000443308.jpg,000000443308.jpg,bear,no,Is there a bear in the image?
+popev2_000625,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000443308.jpg,000000443308.jpg,bear,yes,Is there a bear in the image?
+popev2_000626,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000388991.jpg,000000388991.jpg,cake,no,Is there a cake in the image?
+popev2_000627,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000388991.jpg,000000388991.jpg,cake,yes,Is there a cake in the image?
+popev2_000628,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000544301.jpg,000000544301.jpg,elephant,no,Is there a elephant in the image?
+popev2_000629,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000544301.jpg,000000544301.jpg,elephant,yes,Is there a elephant in the image?
+popev2_000630,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000172727.jpg,000000172727.jpg,giraffe,no,Is there a giraffe in the image?
+popev2_000631,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000172727.jpg,000000172727.jpg,giraffe,yes,Is there a giraffe in the image?
+popev2_000632,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000255791.jpg,000000255791.jpg,zebra,no,Is there a zebra in the image?
+popev2_000633,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000255791.jpg,000000255791.jpg,zebra,yes,Is there a zebra in the image?
+popev2_000634,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000356764.jpg,000000356764.jpg,banana,no,Is there a banana in the image?
+popev2_000635,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000356764.jpg,000000356764.jpg,banana,yes,Is there a banana in the image?
+popev2_000636,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000226913.jpg,000000226913.jpg,mouse,no,Is there a mouse in the image?
+popev2_000637,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000226913.jpg,000000226913.jpg,mouse,yes,Is there a mouse in the image?
+popev2_000638,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000162113.jpg,000000162113.jpg,sink,no,Is there a sink in the image?
+popev2_000639,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000162113.jpg,000000162113.jpg,sink,yes,Is there a sink in the image?
+popev2_000640,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000524725.jpg,000000524725.jpg,parking meter,no,Is there a parking meter in the image?
+popev2_000641,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000524725.jpg,000000524725.jpg,parking meter,yes,Is there a parking meter in the image?
+popev2_000642,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000061307.jpg,000000061307.jpg,orange,no,Is there a orange in the image?
+popev2_000643,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000061307.jpg,000000061307.jpg,orange,yes,Is there a orange in the image?
+popev2_000644,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000421476.jpg,000000421476.jpg,knife,no,Is there a knife in the image?
+popev2_000645,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000421476.jpg,000000421476.jpg,knife,yes,Is there a knife in the image?
+popev2_000646,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000148677.jpg,000000148677.jpg,cat,no,Is there a cat in the image?
+popev2_000647,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000148677.jpg,000000148677.jpg,cat,yes,Is there a cat in the image?
+popev2_000648,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000425184.jpg,000000425184.jpg,person,no,Is there a person in the image?
+popev2_000649,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000425184.jpg,000000425184.jpg,person,yes,Is there a person in the image?
+popev2_000650,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000157350.jpg,000000157350.jpg,teddy bear,no,Is there a teddy bear in the image?
+popev2_000651,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000157350.jpg,000000157350.jpg,teddy bear,yes,Is there a teddy bear in the image?
+popev2_000652,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000487589.jpg,000000487589.jpg,baseball glove,no,Is there a baseball glove in the image?
+popev2_000653,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000487589.jpg,000000487589.jpg,baseball glove,yes,Is there a baseball glove in the image?
+popev2_000654,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000561589.jpg,000000561589.jpg,wine glass,no,Is there a wine glass in the image?
+popev2_000655,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000561589.jpg,000000561589.jpg,wine glass,yes,Is there a wine glass in the image?
+popev2_000656,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000180580.jpg,000000180580.jpg,bowl,no,Is there a bowl in the image?
+popev2_000657,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000180580.jpg,000000180580.jpg,bowl,yes,Is there a bowl in the image?
+popev2_000658,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000479195.jpg,000000479195.jpg,fire hydrant,no,Is there a fire hydrant in the image?
+popev2_000659,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000479195.jpg,000000479195.jpg,fire hydrant,yes,Is there a fire hydrant in the image?
+popev2_000660,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000097696.jpg,000000097696.jpg,keyboard,no,Is there a keyboard in the image?
+popev2_000661,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000097696.jpg,000000097696.jpg,keyboard,yes,Is there a keyboard in the image?
+popev2_000662,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000504999.jpg,000000504999.jpg,traffic light,no,Is there a traffic light in the image?
+popev2_000663,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000504999.jpg,000000504999.jpg,traffic light,yes,Is there a traffic light in the image?
+popev2_000664,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000275718.jpg,000000275718.jpg,suitcase,no,Is there a suitcase in the image?
+popev2_000665,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000275718.jpg,000000275718.jpg,suitcase,yes,Is there a suitcase in the image?
+popev2_000666,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000498295.jpg,000000498295.jpg,wine glass,no,Is there a wine glass in the image?
+popev2_000667,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000498295.jpg,000000498295.jpg,wine glass,yes,Is there a wine glass in the image?
+popev2_000668,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000153656.jpg,000000153656.jpg,cup,no,Is there a cup in the image?
+popev2_000669,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000153656.jpg,000000153656.jpg,cup,yes,Is there a cup in the image?
+popev2_000670,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000084825.jpg,000000084825.jpg,skis,no,Is there a skis in the image?
+popev2_000671,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000084825.jpg,000000084825.jpg,skis,yes,Is there a skis in the image?
+popev2_000672,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000366508.jpg,000000366508.jpg,bear,no,Is there a bear in the image?
+popev2_000673,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000366508.jpg,000000366508.jpg,bear,yes,Is there a bear in the image?
+popev2_000674,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000503761.jpg,000000503761.jpg,apple,no,Is there a apple in the image?
+popev2_000675,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000503761.jpg,000000503761.jpg,apple,yes,Is there a apple in the image?
+popev2_000676,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000210286.jpg,000000210286.jpg,baseball glove,no,Is there a baseball glove in the image?
+popev2_000677,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000210286.jpg,000000210286.jpg,baseball glove,yes,Is there a baseball glove in the image?
+popev2_000678,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000318726.jpg,000000318726.jpg,chair,no,Is there a chair in the image?
+popev2_000679,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000318726.jpg,000000318726.jpg,chair,yes,Is there a chair in the image?
+popev2_000680,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000066381.jpg,000000066381.jpg,baseball bat,no,Is there a baseball bat in the image?
+popev2_000681,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000066381.jpg,000000066381.jpg,baseball bat,yes,Is there a baseball bat in the image?
+popev2_000682,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000231744.jpg,000000231744.jpg,vase,no,Is there a vase in the image?
+popev2_000683,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000231744.jpg,000000231744.jpg,vase,yes,Is there a vase in the image?
+popev2_000684,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000188146.jpg,000000188146.jpg,bed,no,Is there a bed in the image?
+popev2_000685,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000188146.jpg,000000188146.jpg,bed,yes,Is there a bed in the image?
+popev2_000686,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000416668.jpg,000000416668.jpg,sink,no,Is there a sink in the image?
+popev2_000687,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000416668.jpg,000000416668.jpg,sink,yes,Is there a sink in the image?
+popev2_000688,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000333848.jpg,000000333848.jpg,dog,no,Is there a dog in the image?
+popev2_000689,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000333848.jpg,000000333848.jpg,dog,yes,Is there a dog in the image?
+popev2_000690,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000485945.jpg,000000485945.jpg,bird,no,Is there a bird in the image?
+popev2_000691,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000485945.jpg,000000485945.jpg,bird,yes,Is there a bird in the image?
+popev2_000692,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000577787.jpg,000000577787.jpg,stop sign,no,Is there a stop sign in the image?
+popev2_000693,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000577787.jpg,000000577787.jpg,stop sign,yes,Is there a stop sign in the image?
+popev2_000694,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000030449.jpg,000000030449.jpg,refrigerator,no,Is there a refrigerator in the image?
+popev2_000695,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000030449.jpg,000000030449.jpg,refrigerator,yes,Is there a refrigerator in the image?
+popev2_000696,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000441473.jpg,000000441473.jpg,toilet,no,Is there a toilet in the image?
+popev2_000697,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000441473.jpg,000000441473.jpg,toilet,yes,Is there a toilet in the image?
+popev2_000698,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000447108.jpg,000000447108.jpg,horse,no,Is there a horse in the image?
+popev2_000699,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000447108.jpg,000000447108.jpg,horse,yes,Is there a horse in the image?
+popev2_000700,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000435692.jpg,000000435692.jpg,kite,no,Is there a kite in the image?
+popev2_000701,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000435692.jpg,000000435692.jpg,kite,yes,Is there a kite in the image?
+popev2_000702,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000141741.jpg,000000141741.jpg,apple,no,Is there a apple in the image?
+popev2_000703,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000141741.jpg,000000141741.jpg,apple,yes,Is there a apple in the image?
+popev2_000704,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000298322.jpg,000000298322.jpg,cake,no,Is there a cake in the image?
+popev2_000705,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000298322.jpg,000000298322.jpg,cake,yes,Is there a cake in the image?
+popev2_000706,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000113360.jpg,000000113360.jpg,elephant,no,Is there a elephant in the image?
+popev2_000707,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000113360.jpg,000000113360.jpg,elephant,yes,Is there a elephant in the image?
+popev2_000708,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000572789.jpg,000000572789.jpg,tie,no,Is there a tie in the image?
+popev2_000709,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000572789.jpg,000000572789.jpg,tie,yes,Is there a tie in the image?
+popev2_000710,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000209012.jpg,000000209012.jpg,microwave,no,Is there a microwave in the image?
+popev2_000711,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000209012.jpg,000000209012.jpg,microwave,yes,Is there a microwave in the image?
+popev2_000712,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000176314.jpg,000000176314.jpg,horse,no,Is there a horse in the image?
+popev2_000713,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000176314.jpg,000000176314.jpg,horse,yes,Is there a horse in the image?
+popev2_000714,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000242426.jpg,000000242426.jpg,giraffe,no,Is there a giraffe in the image?
+popev2_000715,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000242426.jpg,000000242426.jpg,giraffe,yes,Is there a giraffe in the image?
+popev2_000716,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000485317.jpg,000000485317.jpg,tv,no,Is there a tv in the image?
+popev2_000717,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000485317.jpg,000000485317.jpg,tv,yes,Is there a tv in the image?
+popev2_000718,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000450458.jpg,000000450458.jpg,car,no,Is there a car in the image?
+popev2_000719,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000450458.jpg,000000450458.jpg,car,yes,Is there a car in the image?
+popev2_000720,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000006578.jpg,000000006578.jpg,hair drier,no,Is there a hair drier in the image?
+popev2_000721,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000006578.jpg,000000006578.jpg,hair drier,yes,Is there a hair drier in the image?
+popev2_000722,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000281019.jpg,000000281019.jpg,toilet,no,Is there a toilet in the image?
+popev2_000723,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000281019.jpg,000000281019.jpg,toilet,yes,Is there a toilet in the image?
+popev2_000724,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000156739.jpg,000000156739.jpg,toilet,no,Is there a toilet in the image?
+popev2_000725,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000156739.jpg,000000156739.jpg,toilet,yes,Is there a toilet in the image?
+popev2_000726,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000355110.jpg,000000355110.jpg,donut,no,Is there a donut in the image?
+popev2_000727,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000355110.jpg,000000355110.jpg,donut,yes,Is there a donut in the image?
+popev2_000728,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000402779.jpg,000000402779.jpg,keyboard,no,Is there a keyboard in the image?
+popev2_000729,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000402779.jpg,000000402779.jpg,keyboard,yes,Is there a keyboard in the image?
+popev2_000730,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000175334.jpg,000000175334.jpg,tie,no,Is there a tie in the image?
+popev2_000731,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000175334.jpg,000000175334.jpg,tie,yes,Is there a tie in the image?
+popev2_000732,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000556637.jpg,000000556637.jpg,donut,no,Is there a donut in the image?
+popev2_000733,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000556637.jpg,000000556637.jpg,donut,yes,Is there a donut in the image?
+popev2_000734,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000442735.jpg,000000442735.jpg,parking meter,no,Is there a parking meter in the image?
+popev2_000735,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000442735.jpg,000000442735.jpg,parking meter,yes,Is there a parking meter in the image?
+popev2_000736,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000322357.jpg,000000322357.jpg,bench,no,Is there a bench in the image?
+popev2_000737,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000322357.jpg,000000322357.jpg,bench,yes,Is there a bench in the image?
+popev2_000738,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000044801.jpg,000000044801.jpg,bus,no,Is there a bus in the image?
+popev2_000739,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000044801.jpg,000000044801.jpg,bus,yes,Is there a bus in the image?
+popev2_000740,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000391361.jpg,000000391361.jpg,bottle,no,Is there a bottle in the image?
+popev2_000741,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000391361.jpg,000000391361.jpg,bottle,yes,Is there a bottle in the image?
+popev2_000742,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000167074.jpg,000000167074.jpg,car,no,Is there a car in the image?
+popev2_000743,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000167074.jpg,000000167074.jpg,car,yes,Is there a car in the image?
+popev2_000744,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000289004.jpg,000000289004.jpg,traffic light,no,Is there a traffic light in the image?
+popev2_000745,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000289004.jpg,000000289004.jpg,traffic light,yes,Is there a traffic light in the image?
+popev2_000746,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000495435.jpg,000000495435.jpg,pizza,no,Is there a pizza in the image?
+popev2_000747,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000495435.jpg,000000495435.jpg,pizza,yes,Is there a pizza in the image?
+popev2_000748,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000401433.jpg,000000401433.jpg,elephant,no,Is there a elephant in the image?
+popev2_000749,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000401433.jpg,000000401433.jpg,elephant,yes,Is there a elephant in the image?
+popev2_000750,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000214326.jpg,000000214326.jpg,cell phone,no,Is there a cell phone in the image?
+popev2_000751,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000214326.jpg,000000214326.jpg,cell phone,yes,Is there a cell phone in the image?
+popev2_000752,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000208844.jpg,000000208844.jpg,teddy bear,no,Is there a teddy bear in the image?
+popev2_000753,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000208844.jpg,000000208844.jpg,teddy bear,yes,Is there a teddy bear in the image?
+popev2_000754,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000477782.jpg,000000477782.jpg,baseball bat,no,Is there a baseball bat in the image?
+popev2_000755,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000477782.jpg,000000477782.jpg,baseball bat,yes,Is there a baseball bat in the image?
+popev2_000756,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000160064.jpg,000000160064.jpg,bench,no,Is there a bench in the image?
+popev2_000757,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000160064.jpg,000000160064.jpg,bench,yes,Is there a bench in the image?
+popev2_000758,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000356380.jpg,000000356380.jpg,couch,no,Is there a couch in the image?
+popev2_000759,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000356380.jpg,000000356380.jpg,couch,yes,Is there a couch in the image?
+popev2_000760,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000036523.jpg,000000036523.jpg,cat,no,Is there a cat in the image?
+popev2_000761,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000036523.jpg,000000036523.jpg,cat,yes,Is there a cat in the image?
+popev2_000762,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000205086.jpg,000000205086.jpg,sports ball,no,Is there a sports ball in the image?
+popev2_000763,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000205086.jpg,000000205086.jpg,sports ball,yes,Is there a sports ball in the image?
+popev2_000764,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000425859.jpg,000000425859.jpg,bowl,no,Is there a bowl in the image?
+popev2_000765,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000425859.jpg,000000425859.jpg,bowl,yes,Is there a bowl in the image?
+popev2_000766,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000054092.jpg,000000054092.jpg,carrot,no,Is there a carrot in the image?
+popev2_000767,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000054092.jpg,000000054092.jpg,carrot,yes,Is there a carrot in the image?
+popev2_000768,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000379542.jpg,000000379542.jpg,skateboard,no,Is there a skateboard in the image?
+popev2_000769,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000379542.jpg,000000379542.jpg,skateboard,yes,Is there a skateboard in the image?
+popev2_000770,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000348801.jpg,000000348801.jpg,tv,no,Is there a tv in the image?
+popev2_000771,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000348801.jpg,000000348801.jpg,tv,yes,Is there a tv in the image?
+popev2_000772,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000574356.jpg,000000574356.jpg,scissors,no,Is there a scissors in the image?
+popev2_000773,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000574356.jpg,000000574356.jpg,scissors,yes,Is there a scissors in the image?
+popev2_000774,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000100564.jpg,000000100564.jpg,microwave,no,Is there a microwave in the image?
+popev2_000775,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000100564.jpg,000000100564.jpg,microwave,yes,Is there a microwave in the image?
+popev2_000776,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000389123.jpg,000000389123.jpg,boat,no,Is there a boat in the image?
+popev2_000777,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000389123.jpg,000000389123.jpg,boat,yes,Is there a boat in the image?
+popev2_000778,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000219946.jpg,000000219946.jpg,cup,no,Is there a cup in the image?
+popev2_000779,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000219946.jpg,000000219946.jpg,cup,yes,Is there a cup in the image?
+popev2_000780,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000510790.jpg,000000510790.jpg,tennis racket,no,Is there a tennis racket in the image?
+popev2_000781,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000510790.jpg,000000510790.jpg,tennis racket,yes,Is there a tennis racket in the image?
+popev2_000782,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000534019.jpg,000000534019.jpg,fork,no,Is there a fork in the image?
+popev2_000783,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000534019.jpg,000000534019.jpg,fork,yes,Is there a fork in the image?
+popev2_000784,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000359951.jpg,000000359951.jpg,carrot,no,Is there a carrot in the image?
+popev2_000785,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000359951.jpg,000000359951.jpg,carrot,yes,Is there a carrot in the image?
+popev2_000786,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000144049.jpg,000000144049.jpg,bowl,no,Is there a bowl in the image?
+popev2_000787,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000144049.jpg,000000144049.jpg,bowl,yes,Is there a bowl in the image?
+popev2_000788,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000313156.jpg,000000313156.jpg,bench,no,Is there a bench in the image?
+popev2_000789,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000313156.jpg,000000313156.jpg,bench,yes,Is there a bench in the image?
+popev2_000790,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000254535.jpg,000000254535.jpg,baseball glove,no,Is there a baseball glove in the image?
+popev2_000791,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000254535.jpg,000000254535.jpg,baseball glove,yes,Is there a baseball glove in the image?
+popev2_000792,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000482810.jpg,000000482810.jpg,person,no,Is there a person in the image?
+popev2_000793,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000482810.jpg,000000482810.jpg,person,yes,Is there a person in the image?
+popev2_000794,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000157020.jpg,000000157020.jpg,bicycle,no,Is there a bicycle in the image?
+popev2_000795,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000157020.jpg,000000157020.jpg,bicycle,yes,Is there a bicycle in the image?
+popev2_000796,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000545476.jpg,000000545476.jpg,book,no,Is there a book in the image?
+popev2_000797,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000545476.jpg,000000545476.jpg,book,yes,Is there a book in the image?
+popev2_000798,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000448308.jpg,000000448308.jpg,knife,no,Is there a knife in the image?
+popev2_000799,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000448308.jpg,000000448308.jpg,knife,yes,Is there a knife in the image?
+popev2_000800,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000515421.jpg,000000515421.jpg,book,no,Is there a book in the image?
+popev2_000801,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000515421.jpg,000000515421.jpg,book,yes,Is there a book in the image?
+popev2_000802,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000344802.jpg,000000344802.jpg,donut,no,Is there a donut in the image?
+popev2_000803,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000344802.jpg,000000344802.jpg,donut,yes,Is there a donut in the image?
+popev2_000804,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000244816.jpg,000000244816.jpg,sink,no,Is there a sink in the image?
+popev2_000805,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000244816.jpg,000000244816.jpg,sink,yes,Is there a sink in the image?
+popev2_000806,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000504216.jpg,000000504216.jpg,fire hydrant,no,Is there a fire hydrant in the image?
+popev2_000807,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000504216.jpg,000000504216.jpg,fire hydrant,yes,Is there a fire hydrant in the image?
+popev2_000808,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000033882.jpg,000000033882.jpg,teddy bear,no,Is there a teddy bear in the image?
+popev2_000809,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000033882.jpg,000000033882.jpg,teddy bear,yes,Is there a teddy bear in the image?
+popev2_000810,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000177314.jpg,000000177314.jpg,broccoli,no,Is there a broccoli in the image?
+popev2_000811,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000177314.jpg,000000177314.jpg,broccoli,yes,Is there a broccoli in the image?
+popev2_000812,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000283059.jpg,000000283059.jpg,refrigerator,no,Is there a refrigerator in the image?
+popev2_000813,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000283059.jpg,000000283059.jpg,refrigerator,yes,Is there a refrigerator in the image?
+popev2_000814,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000381160.jpg,000000381160.jpg,mouse,no,Is there a mouse in the image?
+popev2_000815,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000381160.jpg,000000381160.jpg,mouse,yes,Is there a mouse in the image?
+popev2_000816,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000180587.jpg,000000180587.jpg,person,no,Is there a person in the image?
+popev2_000817,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000180587.jpg,000000180587.jpg,person,yes,Is there a person in the image?
+popev2_000818,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000138461.jpg,000000138461.jpg,cell phone,no,Is there a cell phone in the image?
+popev2_000819,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000138461.jpg,000000138461.jpg,cell phone,yes,Is there a cell phone in the image?
+popev2_000820,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000103819.jpg,000000103819.jpg,sheep,no,Is there a sheep in the image?
+popev2_000821,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000103819.jpg,000000103819.jpg,sheep,yes,Is there a sheep in the image?
+popev2_000822,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000515202.jpg,000000515202.jpg,toaster,no,Is there a toaster in the image?
+popev2_000823,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000515202.jpg,000000515202.jpg,toaster,yes,Is there a toaster in the image?
+popev2_000824,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000202800.jpg,000000202800.jpg,bowl,no,Is there a bowl in the image?
+popev2_000825,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000202800.jpg,000000202800.jpg,bowl,yes,Is there a bowl in the image?
+popev2_000826,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000510449.jpg,000000510449.jpg,bear,no,Is there a bear in the image?
+popev2_000827,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000510449.jpg,000000510449.jpg,bear,yes,Is there a bear in the image?
+popev2_000828,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000072621.jpg,000000072621.jpg,bird,no,Is there a bird in the image?
+popev2_000829,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000072621.jpg,000000072621.jpg,bird,yes,Is there a bird in the image?
+popev2_000830,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000068572.jpg,000000068572.jpg,motorcycle,no,Is there a motorcycle in the image?
+popev2_000831,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000068572.jpg,000000068572.jpg,motorcycle,yes,Is there a motorcycle in the image?
+popev2_000832,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000209701.jpg,000000209701.jpg,baseball glove,no,Is there a baseball glove in the image?
+popev2_000833,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000209701.jpg,000000209701.jpg,baseball glove,yes,Is there a baseball glove in the image?
+popev2_000834,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000292579.jpg,000000292579.jpg,donut,no,Is there a donut in the image?
+popev2_000835,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000292579.jpg,000000292579.jpg,donut,yes,Is there a donut in the image?
+popev2_000836,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000230393.jpg,000000230393.jpg,baseball bat,no,Is there a baseball bat in the image?
+popev2_000837,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000230393.jpg,000000230393.jpg,baseball bat,yes,Is there a baseball bat in the image?
+popev2_000838,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000057274.jpg,000000057274.jpg,bench,no,Is there a bench in the image?
+popev2_000839,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000057274.jpg,000000057274.jpg,bench,yes,Is there a bench in the image?
+popev2_000840,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000404015.jpg,000000404015.jpg,skateboard,no,Is there a skateboard in the image?
+popev2_000841,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000404015.jpg,000000404015.jpg,skateboard,yes,Is there a skateboard in the image?
+popev2_000842,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000329652.jpg,000000329652.jpg,fork,no,Is there a fork in the image?
+popev2_000843,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000329652.jpg,000000329652.jpg,fork,yes,Is there a fork in the image?
+popev2_000844,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000303814.jpg,000000303814.jpg,frisbee,no,Is there a frisbee in the image?
+popev2_000845,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000303814.jpg,000000303814.jpg,frisbee,yes,Is there a frisbee in the image?
+popev2_000846,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000185276.jpg,000000185276.jpg,sink,no,Is there a sink in the image?
+popev2_000847,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000185276.jpg,000000185276.jpg,sink,yes,Is there a sink in the image?
+popev2_000848,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000413497.jpg,000000413497.jpg,clock,no,Is there a clock in the image?
+popev2_000849,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000413497.jpg,000000413497.jpg,clock,yes,Is there a clock in the image?
+popev2_000850,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000548894.jpg,000000548894.jpg,tie,no,Is there a tie in the image?
+popev2_000851,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000548894.jpg,000000548894.jpg,tie,yes,Is there a tie in the image?
+popev2_000852,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000383607.jpg,000000383607.jpg,stop sign,no,Is there a stop sign in the image?
+popev2_000853,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000383607.jpg,000000383607.jpg,stop sign,yes,Is there a stop sign in the image?
+popev2_000854,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000184121.jpg,000000184121.jpg,skis,no,Is there a skis in the image?
+popev2_000855,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000184121.jpg,000000184121.jpg,skis,yes,Is there a skis in the image?
+popev2_000856,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000164102.jpg,000000164102.jpg,spoon,no,Is there a spoon in the image?
+popev2_000857,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000164102.jpg,000000164102.jpg,spoon,yes,Is there a spoon in the image?
+popev2_000858,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000128516.jpg,000000128516.jpg,person,no,Is there a person in the image?
+popev2_000859,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000128516.jpg,000000128516.jpg,person,yes,Is there a person in the image?
+popev2_000860,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000026162.jpg,000000026162.jpg,stop sign,no,Is there a stop sign in the image?
+popev2_000861,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000026162.jpg,000000026162.jpg,stop sign,yes,Is there a stop sign in the image?
+popev2_000862,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000434125.jpg,000000434125.jpg,traffic light,no,Is there a traffic light in the image?
+popev2_000863,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000434125.jpg,000000434125.jpg,traffic light,yes,Is there a traffic light in the image?
+popev2_000864,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000208079.jpg,000000208079.jpg,skis,no,Is there a skis in the image?
+popev2_000865,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000208079.jpg,000000208079.jpg,skis,yes,Is there a skis in the image?
+popev2_000866,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000208020.jpg,000000208020.jpg,bird,no,Is there a bird in the image?
+popev2_000867,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000208020.jpg,000000208020.jpg,bird,yes,Is there a bird in the image?
+popev2_000868,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000361255.jpg,000000361255.jpg,cat,no,Is there a cat in the image?
+popev2_000869,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000361255.jpg,000000361255.jpg,cat,yes,Is there a cat in the image?
+popev2_000870,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000503479.jpg,000000503479.jpg,couch,no,Is there a couch in the image?
+popev2_000871,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000503479.jpg,000000503479.jpg,couch,yes,Is there a couch in the image?
+popev2_000872,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000254510.jpg,000000254510.jpg,kite,no,Is there a kite in the image?
+popev2_000873,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000254510.jpg,000000254510.jpg,kite,yes,Is there a kite in the image?
+popev2_000874,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000274036.jpg,000000274036.jpg,sheep,no,Is there a sheep in the image?
+popev2_000875,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000274036.jpg,000000274036.jpg,sheep,yes,Is there a sheep in the image?
+popev2_000876,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000223776.jpg,000000223776.jpg,train,no,Is there a train in the image?
+popev2_000877,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000223776.jpg,000000223776.jpg,train,yes,Is there a train in the image?
+popev2_000878,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000194576.jpg,000000194576.jpg,cat,no,Is there a cat in the image?
+popev2_000879,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000194576.jpg,000000194576.jpg,cat,yes,Is there a cat in the image?
+popev2_000880,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000316708.jpg,000000316708.jpg,laptop,no,Is there a laptop in the image?
+popev2_000881,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000316708.jpg,000000316708.jpg,laptop,yes,Is there a laptop in the image?
+popev2_000882,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000273684.jpg,000000273684.jpg,baseball glove,no,Is there a baseball glove in the image?
+popev2_000883,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000273684.jpg,000000273684.jpg,baseball glove,yes,Is there a baseball glove in the image?
+popev2_000884,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000119225.jpg,000000119225.jpg,sports ball,no,Is there a sports ball in the image?
+popev2_000885,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000119225.jpg,000000119225.jpg,sports ball,yes,Is there a sports ball in the image?
+popev2_000886,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000308101.jpg,000000308101.jpg,sandwich,no,Is there a sandwich in the image?
+popev2_000887,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000308101.jpg,000000308101.jpg,sandwich,yes,Is there a sandwich in the image?
+popev2_000888,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000243970.jpg,000000243970.jpg,spoon,no,Is there a spoon in the image?
+popev2_000889,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000243970.jpg,000000243970.jpg,spoon,yes,Is there a spoon in the image?
+popev2_000890,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000086412.jpg,000000086412.jpg,keyboard,no,Is there a keyboard in the image?
+popev2_000891,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000086412.jpg,000000086412.jpg,keyboard,yes,Is there a keyboard in the image?
+popev2_000892,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000204853.jpg,000000204853.jpg,couch,no,Is there a couch in the image?
+popev2_000893,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000204853.jpg,000000204853.jpg,couch,yes,Is there a couch in the image?
+popev2_000894,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000389772.jpg,000000389772.jpg,tennis racket,no,Is there a tennis racket in the image?
+popev2_000895,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000389772.jpg,000000389772.jpg,tennis racket,yes,Is there a tennis racket in the image?
+popev2_000896,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000306710.jpg,000000306710.jpg,kite,no,Is there a kite in the image?
+popev2_000897,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000306710.jpg,000000306710.jpg,kite,yes,Is there a kite in the image?
+popev2_000898,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000226751.jpg,000000226751.jpg,wine glass,no,Is there a wine glass in the image?
+popev2_000899,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000226751.jpg,000000226751.jpg,wine glass,yes,Is there a wine glass in the image?
+popev2_000900,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000452964.jpg,000000452964.jpg,baseball glove,no,Is there a baseball glove in the image?
+popev2_000901,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000452964.jpg,000000452964.jpg,baseball glove,yes,Is there a baseball glove in the image?
+popev2_000902,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000160110.jpg,000000160110.jpg,zebra,no,Is there a zebra in the image?
+popev2_000903,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000160110.jpg,000000160110.jpg,zebra,yes,Is there a zebra in the image?
+popev2_000904,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000288115.jpg,000000288115.jpg,train,no,Is there a train in the image?
+popev2_000905,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000288115.jpg,000000288115.jpg,train,yes,Is there a train in the image?
+popev2_000906,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000256309.jpg,000000256309.jpg,toaster,no,Is there a toaster in the image?
+popev2_000907,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000256309.jpg,000000256309.jpg,toaster,yes,Is there a toaster in the image?
+popev2_000908,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000390072.jpg,000000390072.jpg,cell phone,no,Is there a cell phone in the image?
+popev2_000909,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000390072.jpg,000000390072.jpg,cell phone,yes,Is there a cell phone in the image?
+popev2_000910,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000565918.jpg,000000565918.jpg,fork,no,Is there a fork in the image?
+popev2_000911,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000565918.jpg,000000565918.jpg,fork,yes,Is there a fork in the image?
+popev2_000912,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000534268.jpg,000000534268.jpg,couch,no,Is there a couch in the image?
+popev2_000913,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000534268.jpg,000000534268.jpg,couch,yes,Is there a couch in the image?
+popev2_000914,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000039288.jpg,000000039288.jpg,banana,no,Is there a banana in the image?
+popev2_000915,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000039288.jpg,000000039288.jpg,banana,yes,Is there a banana in the image?
+popev2_000916,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000548882.jpg,000000548882.jpg,knife,no,Is there a knife in the image?
+popev2_000917,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000548882.jpg,000000548882.jpg,knife,yes,Is there a knife in the image?
+popev2_000918,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000429671.jpg,000000429671.jpg,cow,no,Is there a cow in the image?
+popev2_000919,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000429671.jpg,000000429671.jpg,cow,yes,Is there a cow in the image?
+popev2_000920,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000420485.jpg,000000420485.jpg,train,no,Is there a train in the image?
+popev2_000921,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000420485.jpg,000000420485.jpg,train,yes,Is there a train in the image?
+popev2_000922,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000106229.jpg,000000106229.jpg,hair drier,no,Is there a hair drier in the image?
+popev2_000923,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000106229.jpg,000000106229.jpg,hair drier,yes,Is there a hair drier in the image?
+popev2_000924,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000227066.jpg,000000227066.jpg,donut,no,Is there a donut in the image?
+popev2_000925,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000227066.jpg,000000227066.jpg,donut,yes,Is there a donut in the image?
+popev2_000926,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000514800.jpg,000000514800.jpg,handbag,no,Is there a handbag in the image?
+popev2_000927,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000514800.jpg,000000514800.jpg,handbag,yes,Is there a handbag in the image?
+popev2_000928,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000382345.jpg,000000382345.jpg,kite,no,Is there a kite in the image?
+popev2_000929,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000382345.jpg,000000382345.jpg,kite,yes,Is there a kite in the image?
+popev2_000930,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000539922.jpg,000000539922.jpg,vase,no,Is there a vase in the image?
+popev2_000931,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000539922.jpg,000000539922.jpg,vase,yes,Is there a vase in the image?
+popev2_000932,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000385522.jpg,000000385522.jpg,horse,no,Is there a horse in the image?
+popev2_000933,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000385522.jpg,000000385522.jpg,horse,yes,Is there a horse in the image?
+popev2_000934,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000052368.jpg,000000052368.jpg,umbrella,no,Is there a umbrella in the image?
+popev2_000935,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000052368.jpg,000000052368.jpg,umbrella,yes,Is there a umbrella in the image?
+popev2_000936,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000137227.jpg,000000137227.jpg,scissors,no,Is there a scissors in the image?
+popev2_000937,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000137227.jpg,000000137227.jpg,scissors,yes,Is there a scissors in the image?
+popev2_000938,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000467334.jpg,000000467334.jpg,dining table,no,Is there a dining table in the image?
+popev2_000939,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000467334.jpg,000000467334.jpg,dining table,yes,Is there a dining table in the image?
+popev2_000940,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000567340.jpg,000000567340.jpg,hot dog,no,Is there a hot dog in the image?
+popev2_000941,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000567340.jpg,000000567340.jpg,hot dog,yes,Is there a hot dog in the image?
+popev2_000942,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000155172.jpg,000000155172.jpg,hot dog,no,Is there a hot dog in the image?
+popev2_000943,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000155172.jpg,000000155172.jpg,hot dog,yes,Is there a hot dog in the image?
+popev2_000944,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000346314.jpg,000000346314.jpg,baseball bat,no,Is there a baseball bat in the image?
+popev2_000945,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000346314.jpg,000000346314.jpg,baseball bat,yes,Is there a baseball bat in the image?
+popev2_000946,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000195213.jpg,000000195213.jpg,skis,no,Is there a skis in the image?
+popev2_000947,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000195213.jpg,000000195213.jpg,skis,yes,Is there a skis in the image?
+popev2_000948,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000567389.jpg,000000567389.jpg,keyboard,no,Is there a keyboard in the image?
+popev2_000949,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000567389.jpg,000000567389.jpg,keyboard,yes,Is there a keyboard in the image?
+popev2_000950,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000375483.jpg,000000375483.jpg,hair drier,no,Is there a hair drier in the image?
+popev2_000951,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000375483.jpg,000000375483.jpg,hair drier,yes,Is there a hair drier in the image?
+popev2_000952,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000436348.jpg,000000436348.jpg,backpack,no,Is there a backpack in the image?
+popev2_000953,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000436348.jpg,000000436348.jpg,backpack,yes,Is there a backpack in the image?
+popev2_000954,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000475275.jpg,000000475275.jpg,zebra,no,Is there a zebra in the image?
+popev2_000955,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000475275.jpg,000000475275.jpg,zebra,yes,Is there a zebra in the image?
+popev2_000956,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000493295.jpg,000000493295.jpg,potted plant,no,Is there a potted plant in the image?
+popev2_000957,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000493295.jpg,000000493295.jpg,potted plant,yes,Is there a potted plant in the image?
+popev2_000958,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000185558.jpg,000000185558.jpg,bench,no,Is there a bench in the image?
+popev2_000959,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000185558.jpg,000000185558.jpg,bench,yes,Is there a bench in the image?
+popev2_000960,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000318837.jpg,000000318837.jpg,cat,no,Is there a cat in the image?
+popev2_000961,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000318837.jpg,000000318837.jpg,cat,yes,Is there a cat in the image?
+popev2_000962,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000031885.jpg,000000031885.jpg,knife,no,Is there a knife in the image?
+popev2_000963,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000031885.jpg,000000031885.jpg,knife,yes,Is there a knife in the image?
+popev2_000964,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000122498.jpg,000000122498.jpg,oven,no,Is there a oven in the image?
+popev2_000965,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000122498.jpg,000000122498.jpg,oven,yes,Is there a oven in the image?
+popev2_000966,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000118477.jpg,000000118477.jpg,spoon,no,Is there a spoon in the image?
+popev2_000967,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000118477.jpg,000000118477.jpg,spoon,yes,Is there a spoon in the image?
+popev2_000968,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000458401.jpg,000000458401.jpg,cow,no,Is there a cow in the image?
+popev2_000969,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000458401.jpg,000000458401.jpg,cow,yes,Is there a cow in the image?
+popev2_000970,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000130037.jpg,000000130037.jpg,bear,no,Is there a bear in the image?
+popev2_000971,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000130037.jpg,000000130037.jpg,bear,yes,Is there a bear in the image?
+popev2_000972,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000185397.jpg,000000185397.jpg,donut,no,Is there a donut in the image?
+popev2_000973,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000185397.jpg,000000185397.jpg,donut,yes,Is there a donut in the image?
+popev2_000974,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000200348.jpg,000000200348.jpg,baseball bat,no,Is there a baseball bat in the image?
+popev2_000975,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000200348.jpg,000000200348.jpg,baseball bat,yes,Is there a baseball bat in the image?
+popev2_000976,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000222564.jpg,000000222564.jpg,microwave,no,Is there a microwave in the image?
+popev2_000977,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000222564.jpg,000000222564.jpg,microwave,yes,Is there a microwave in the image?
+popev2_000978,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000475659.jpg,000000475659.jpg,refrigerator,no,Is there a refrigerator in the image?
+popev2_000979,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000475659.jpg,000000475659.jpg,refrigerator,yes,Is there a refrigerator in the image?
+popev2_000980,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000230210.jpg,000000230210.jpg,dining table,no,Is there a dining table in the image?
+popev2_000981,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000230210.jpg,000000230210.jpg,dining table,yes,Is there a dining table in the image?
+popev2_000982,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000219525.jpg,000000219525.jpg,umbrella,no,Is there a umbrella in the image?
+popev2_000983,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000219525.jpg,000000219525.jpg,umbrella,yes,Is there a umbrella in the image?
+popev2_000984,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000232540.jpg,000000232540.jpg,bird,no,Is there a bird in the image?
+popev2_000985,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000232540.jpg,000000232540.jpg,bird,yes,Is there a bird in the image?
+popev2_000986,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000454143.jpg,000000454143.jpg,suitcase,no,Is there a suitcase in the image?
+popev2_000987,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000454143.jpg,000000454143.jpg,suitcase,yes,Is there a suitcase in the image?
+popev2_000988,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000364994.jpg,000000364994.jpg,dog,no,Is there a dog in the image?
+popev2_000989,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000364994.jpg,000000364994.jpg,dog,yes,Is there a dog in the image?
+popev2_000990,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000229975.jpg,000000229975.jpg,fork,no,Is there a fork in the image?
+popev2_000991,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000229975.jpg,000000229975.jpg,fork,yes,Is there a fork in the image?
+popev2_000992,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000391426.jpg,000000391426.jpg,giraffe,no,Is there a giraffe in the image?
+popev2_000993,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000391426.jpg,000000391426.jpg,giraffe,yes,Is there a giraffe in the image?
+popev2_000994,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000078079.jpg,000000078079.jpg,cat,no,Is there a cat in the image?
+popev2_000995,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000078079.jpg,000000078079.jpg,cat,yes,Is there a cat in the image?
+popev2_000996,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000394172.jpg,000000394172.jpg,fork,no,Is there a fork in the image?
+popev2_000997,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000394172.jpg,000000394172.jpg,fork,yes,Is there a fork in the image?
+popev2_000998,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000276209.jpg,000000276209.jpg,horse,no,Is there a horse in the image?
+popev2_000999,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000276209.jpg,000000276209.jpg,horse,yes,Is there a horse in the image?

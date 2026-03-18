@@ -1,0 +1,73 @@
+[
+  {
+    "total": 60,
+    "valid_predictions": 60,
+    "errors": 0,
+    "accuracy": 0.5833,
+    "gt_distribution": {
+      "0": 30,
+      "1": 30
+    },
+    "pred_distribution": {
+      "0": 12,
+      "1": 47,
+      "2": 1
+    },
+    "yes_rate": 0.7833,
+    "no_rate": 0.2,
+    "uncertain_rate": 0.0167,
+    "avg_latency_sec": 0.5538,
+    "category_accuracy": {
+      "VD": 0.4667,
+      "VS": 0.7
+    },
+    "prompt_mode": "baseline"
+  },
+  {
+    "total": 60,
+    "valid_predictions": 60,
+    "errors": 0,
+    "accuracy": 0.5167,
+    "gt_distribution": {
+      "0": 30,
+      "1": 30
+    },
+    "pred_distribution": {
+      "0": 6,
+      "1": 50,
+      "2": 4
+    },
+    "yes_rate": 0.8333,
+    "no_rate": 0.1,
+    "uncertain_rate": 0.0667,
+    "avg_latency_sec": 0.567,
+    "category_accuracy": {
+      "VD": 0.4667,
+      "VS": 0.5667
+    },
+    "prompt_mode": "uncertain_strict"
+  },
+  {
+    "total": 60,
+    "valid_predictions": 60,
+    "errors": 0,
+    "accuracy": 0.35,
+    "gt_distribution": {
+      "0": 30,
+      "1": 30
+    },
+    "pred_distribution": {
+      "2": 28,
+      "1": 32
+    },
+    "yes_rate": 0.5333,
+    "no_rate": 0.0,
+    "uncertain_rate": 0.4667,
+    "avg_latency_sec": 0.5381,
+    "category_accuracy": {
+      "VD": 0.3333,
+      "VS": 0.3667
+    },
+    "prompt_mode": "uncertain_permissive"
+  }
+]

@@ -1,0 +1,3 @@
+﻿sample_id,question,gt_answer,raw_answer,normalized_answer,image_path
+popev2_000832,Is there a baseball glove in the image?,no,!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!,,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000209701.jpg
+popev2_000833,Is there a baseball glove in the image?,yes,!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!,,D:\svve_vqa\data\pope\raw\POPE_official\POPEv2\dataset\images\images\000000209701.jpg

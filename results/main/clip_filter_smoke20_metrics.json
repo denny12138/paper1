@@ -1,0 +1,14 @@
+{
+  "total": 20,
+  "baseline_accuracy": 0.6,
+  "coverage": 0.45,
+  "retained_total": 9,
+  "filtered_total": 11,
+  "retained_accuracy": 0.3333,
+  "filtered_wrong": 2,
+  "filtered_correct": 9,
+  "wrong_total": 8,
+  "correct_total": 12,
+  "wrong_filtered_rate": 0.25,
+  "correctly_filtered_loss": 0.75
+}
